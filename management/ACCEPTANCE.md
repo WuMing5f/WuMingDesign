@@ -1,0 +1,3 @@
+# Acceptance gates
+
+D1: all foundation documents present, links and scope consistent, no secrets or unlicensed assets, reviewable PR. Skill release: valid SKILL.md metadata, standalone package, explicit tool dependencies and fallbacks, documented permissions, successful clean-install test per claimed platform. Visual test: same briefs and model settings for baseline and candidate; score 1–5 on brief fidelity, composition, typography, color, craft and usability; record failures and raw evidence. Proposed gate: mean >=4 and no dimension <3, no critical factual, accessibility or rights defects. Owner approves before public/paid release. WorkBuddy rules and runtime compatibility must be verified separately.
