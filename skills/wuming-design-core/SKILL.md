@@ -1,6 +1,6 @@
 ---
 name: wuming-design-core
-description: Apply a portable professional design workflow to image, poster, infographic, website and app design tasks; choose visual direction, construct prompts and critique actual outputs.
+description: Apply generic design principles when users request broad art direction or design critique and no specialist design workflow is more appropriate. For specific image, web, poster, social, slide and infographic tasks prefer the matching specialist.
 ---
 
 # WUMING DESIGN Core — v0.1.0 experimental

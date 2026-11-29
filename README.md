@@ -1,27 +1,28 @@
 # WUMING DESIGN
 
-**Design with intelligence.**  
-乌明视觉设计 · 让 AI 更懂专业设计。
+**Design with intelligence.** · 乌明视觉设计
 
-A portable design toolkit for AI agents: skills, copyable prompts, style knowledge and evaluation methods.
+A portable design toolkit for everyday AI creation, with original WUMING art directions, independent skills and copyable prompts.
 
-> Private alpha candidate. Not publicly released. Model compatibility and quality improvement have not yet been established.
+> Private alpha candidates. Not publicly released. Installation, model uplift and commercial compatibility remain unverified.
 
-## Start here
+## Try the current candidates
 
-| Product | Status | Try |
-|---|---|---|
-| WUMING Image Design | Experimental v0.1 Alpha | [中文 Prompt](skills/wuming-image-design/PROMPT.zh-CN.md) · [English Prompt](skills/wuming-image-design/PROMPT.en.md) · [Skill](skills/wuming-image-design/SKILL.md) |
-| Design Core | Experimental v0.1 | [Universal prompt](prompts/UNIVERSAL_DESIGN.md) · [Skill](skills/design-core/SKILL.md) |
-| Visual Atlas | Draft | [12 styles](library/styles/INDEX.md) · [30 prompts](library/prompts/INDEX.md) |
-| Web Design | Planned | [Brief](skills/web-design/README.md) |
+| Product | Version | Skill | Prompt |
+|---|---|---|---|
+| Design Master 综合入口 | 0.1.0-alpha | [Skill](skills/wuming-design-master/SKILL.md) | [中文](skills/wuming-design-master/PROMPT.zh-CN.md) |
+| Image Design 创意生图 | 0.2.0-alpha | [Skill](skills/wuming-image-design/SKILL.md) | [中文](skills/wuming-image-design/PROMPT.zh-CN.md) |
+| Social Design 社交图文 | 0.1.0-alpha | [Skill](skills/wuming-social-design/SKILL.md) | [中文](skills/wuming-social-design/PROMPT.zh-CN.md) |
+| Poster Design 海报 | 0.1.0-alpha | [Skill](skills/wuming-poster-design/SKILL.md) | [中文](skills/wuming-poster-design/PROMPT.zh-CN.md) |
+| Web Design 网站 | 0.1.0-alpha | [Skill](skills/wuming-web-design/SKILL.md) | [中文](skills/wuming-web-design/PROMPT.zh-CN.md) |
+| Slide Design PPT | 0.1.0-alpha | [Skill](skills/wuming-slide-design/SKILL.md) | [中文](skills/wuming-slide-design/PROMPT.zh-CN.md) |
+| Infographic 信息图 | 0.1.0-alpha | [Skill](skills/wuming-infographic/SKILL.md) | [中文](skills/wuming-infographic/PROMPT.zh-CN.md) |
+| Design Core 通用设计 | 0.1.0-alpha | [Skill](skills/wuming-design-core/SKILL.md) | [Prompt](prompts/UNIVERSAL_DESIGN.md) |
 
-Use the prompts in a text-capable AI, or load the skill directory in a compatible host using its own documented method. Image output requires a host with image tools; otherwise the toolkit can produce prompts or design direction.
+For normal chat, paste a prompt and append your brief. For skill-capable agents, load the matching directory using the host's documented mechanism. Actual generation depends on available tools. Design Master supplies routing guidance, not a separately tested orchestration runtime.
 
-## Evidence and limits
+[中文快速开始](README.zh-CN.md) · [Original art directions](skills/wuming-image-design/references/ART_DIRECTION.md) · [Visual Atlas](library/ATLAS_GUIDE.md) · [Offline test kit](benchmarks/image-studio/PILOT_RUNBOOK.md) · [Local packaging](packages/README.md)
 
-[Benchmark protocol](benchmarks/README.md) · [Test briefs](benchmarks/briefs.json). No matched comparison results yet. We do not present concept art as proof of improvement. Please report model/version, task, output and defects when providing feedback. Do not submit confidential material.
+## Evidence & publication
 
-## Publication
-
-GitHub, WorkBuddy and wuming.fun are intended distribution channels, not active releases. See [release checklist](release/ALPHA_CHECKLIST.md) and [licensing status](docs/LICENSING.md). No license has been approved for external redistribution.
+No model comparison has been completed. Do not treat concept images as evidence of improvement. GitHub, WorkBuddy and wuming.fun are planned channels only. [Release gates](release/ALPHA_CHECKLIST.md) · [Licensing](docs/LICENSING.md).
