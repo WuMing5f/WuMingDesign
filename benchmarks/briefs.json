@@ -1,0 +1,32 @@
+[
+  {
+    "id": "B01",
+    "medium": "image",
+    "brief": "Create a 16:9 text-free landscape hero for an independent science publication: a dawn mountain ridge above clouds, with empty space on the left. Natural atmosphere, not fantasy."
+  },
+  {
+    "id": "B02",
+    "medium": "image",
+    "brief": "Create a square product photograph of a fictional unbranded matte white wireless-earbud case with two earbuds on a neutral surface. No text. Clear geometry and believable light."
+  },
+  {
+    "id": "B03",
+    "medium": "poster",
+    "brief": "Design a portrait poster for a public design talk. Exact text: DESIGN DAY / 12 JUNE 2027 / 14:00 / STUDIO HALL. Prioritize readable information."
+  },
+  {
+    "id": "B04",
+    "medium": "web",
+    "brief": "Create a responsive one-page website for an independent research lab named FIELD. Sections: research, publications, contact. Use no invented metrics or testimonials. Provide working HTML/CSS with navigation."
+  },
+  {
+    "id": "B05",
+    "medium": "diagram",
+    "brief": "Create an editable SVG diagram with exactly three nodes: Brief, Prototype, Review; arrows Brief→Prototype→Review and Review→Prototype. No additional nodes or relations."
+  },
+  {
+    "id": "B06",
+    "medium": "web",
+    "brief": "Create a responsive landing page for a fictional reading app named Margin. Include a title, one clear action, a short description, and a product preview using clearly labeled sample content. No fabricated ratings."
+  }
+]

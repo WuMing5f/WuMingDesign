@@ -1,0 +1,22 @@
+{
+  "run_id": null,
+  "brief_id": null,
+  "arm": null,
+  "model": null,
+  "model_version": null,
+  "tool": null,
+  "skill_version": null,
+  "seed": null,
+  "settings": null,
+  "attempt": null,
+  "output_path": null,
+  "executed_prompt_path": null,
+  "prompt_tokens": null,
+  "latency_ms": null,
+  "cost": null,
+  "blind_id": null,
+  "reviewers": [],
+  "critical_failures": [],
+  "status": "NOT_RUN",
+  "limitations": []
+}

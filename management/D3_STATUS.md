@@ -1,0 +1,3 @@
+# D3 — Design Core
+
+Status: experimental implementation submitted, pending independent review. Added 30 principles, 18 anti-patterns, workflow, prompt composition contract, critic rubric, standalone SKILL.md, universal prompt, capability adapter policy and benchmark pilot. Structural checks only. No model or platform installation tests, no visual A/B runs, no uplift claims. D2 visual sample verification remains pending. D4 image design and D5 web design will use this core; D6 matched evaluation and D7 packaging. D1 and D2 PRs remain prerequisites to final merge. Keep repo private; licensing decision pending.
