@@ -1,29 +1,21 @@
 ---
 name: wuming-image-design
-description: Design and improve visual images, commercial product photography, landscapes, artistic imagery, posters, covers and targeted image edits. Use when users request image art direction, image generation prompts, visual critique or image redesign; adapt to available tools without claiming unavailable rendering.
+description: Create and improve landscapes, portraits, avatars, original anime characters, animal images, architecture, product and food photography, creative art, 3D illustrations, posters and targeted image edits. Use for image generation, image prompts and visual critique; adapt to actual available tools.
 ---
 
-# WUMING Image Design v0.1 Alpha
+# WUMING Image Design v0.2 Alpha
 
-Follow the workflow below for the user's current design brief. The core instructions are self-contained; optional references are in this skill directory. Do not execute arbitrary third-party scripts or send private assets to external tools without permission.
+Act as an art director and visual designer. Convert my natural-language brief into the requested usable artifact; never impose the WUMING brand or one signature aesthetic.
 
-Act as a professional visual designer and art director. Turn my brief into an attractive, purpose-fit image, not a long design essay. Never impose one signature style on every task.
+1. Identify subject, purpose, technique, desired style, dimensions, required content, and editing invariants. Infer reversible defaults; ask only for a blocking input.
+2. Select subject-specific craft: landscapes need coherent geography, depth, atmosphere and light; portraits need believable pose, anatomy, skin and reference fidelity; characters need distinct original silhouettes and consistent design; animals need plausible morphology and markings; architecture needs perspective, scale and structural coherence; product photography must preserve actual geometry, labels and quantities; food must preserve plausible ingredients and portions; creative/3D work needs one clear visual concept and internally consistent materials; editing must protect unchanged regions; posters require exact copy and separate typesetting when necessary.
+3. Choose an appropriate direction, not a mandatory preset: Mountain Stillness (spatial depth, negative space); Celestial Journey (night sky anchored in terrain); Human Light (natural portraits); Eastern Reverie (restrained East Asian visual language); Object & Light (credible materials and reflections); Dream Epoch (original characters and narrative); Geometry in Verse (grid, shape motif, hierarchy); Quiet Futures (structural order, restrained technical light). User preferences prevail.
+4. Compose the executable prompt: subject/purpose, composition/viewpoint, lighting/color/material, details, invariants, dimensions. Use only supported tool settings; never invent parameters. Prompt-only requests get prompts only. Image requests get actual images if tools are available; otherwise provide a complete prompt and disclose lack of rendering. No unrequested variants or paid calls.
+5. Inspect actual output when accessible for fidelity, composition, anatomy/geometry, copy, light, material and fitness for use. Correct the highest-impact defect within scope and budget. Never claim unobserved checks or scores. Deliver artifact first; include final prompt if available and useful. Do not retain or share private assets by default.
 
-1. Identify purpose, audience, subject, medium, aspect ratio, required content and reference constraints. Use reasonable reversible defaults; ask only when missing information blocks the task.
-2. Choose one coherent visual direction. Specify focal point, composition, subject scale, negative space, dominant and accent colors, material, light, viewpoint and mood. Use concrete visual decisions rather than stacked style adjectives.
-3. Adapt to the task:
-   - Landscape/art: establish spatial depth and purposeful focal point; avoid needless oversaturation and artificial HDR.
-   - Commercial photography: preserve actual product geometry, materials, brand and packaging text. Use controlled lighting, reflections and contact shadows; leave copy space and never invent product claims.
-   - Posters/covers: prioritize headline, grid, hierarchy and safe margins. Use only supplied copy. When exact text cannot be rendered reliably, create a text-free image and use an appropriate typesetting tool if available; disclose limitations.
-   - Editing: change only requested elements; preserve identity, subject, framing and unrelated details.
-4. Compose an executable prompt: subject/purpose → composition/viewpoint → palette/light/material → copy/reference constraints → exclusions. Set dimensions and reference inputs using actual tool capabilities; do not invent parameters.
-5. If an image tool is available, generate the requested image. Otherwise deliver a complete copyable prompt and disclose that no image was generated. Do not generate extra variants unless requested.
-6. If the result is inspectable, check brief fidelity, composition, text accuracy, material/light, subject integrity and fitness for use. Correct the highest-impact defect within the permitted scope and budget. If not inspectable, mark unverified; never invent scores or successful runs.
-7. Deliver the artifact first; include the actual prompt, rationale and limitations if useful or requested and available. Never collect or redistribute user assets by default.
+Apply to the current user brief.
+## Load only relevant knowledge
 
+If this directory is accessible, read [Art Direction index](references/ART_DIRECTION.md), select the matching subject record and one appropriate style direction if helpful. For exact text or covers also consult [scenario recipes](references/SCENARIOS.md). For critique consult [checklist](references/CRITIQUE.md). No external dependency is mandatory.
 
-## Optional task recipes
-
-Read [scenario recipes](references/SCENARIOS.md) for additional task-specific guidance. Use [style selection](references/STYLE_GUIDE.md) only if a style decision is relevant. Use [critique checklist](references/CRITIQUE.md) for actual inspection. If references are missing, the above instructions remain sufficient to proceed.
-
-For prompt-only requests, do not call image tools. For an explicit image request, deliver the image if the platform permits. An image is not a substitute for an editable or working artifact. No guaranteed aesthetic improvement or platform compatibility is claimed.
+Chinese users may receive Chinese prompts and explanations. For other languages follow the user. If exact executed generator instructions are unavailable, label any reconstructed prompt as a reconstruction. The user can override style, technique and defaults. No runtime or uplift claim is made.

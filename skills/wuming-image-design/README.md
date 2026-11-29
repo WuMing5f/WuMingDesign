@@ -1,12 +1,9 @@
-# WUMING Image Design v0.1 Alpha
+# WUMING Image Design v0.2 Alpha
 
-A portable art-direction and image-design instruction skill. Copyable prompts: [中文](PROMPT.zh-CN.md) | [English](PROMPT.en.md). 
+Landscape, portrait, character/avatar, animal, architecture, product, food, creative/3D and editing workflows. Eight original WUMING art directions are optional; no need to specify a style.
 
-## Use
-1. For a normal chat, paste the complete prompt and add your brief.
-2. For a skill-capable agent, copy this entire directory to a location supported by that host and use the host's own loading instructions. Confirm it recognizes the skill; no platform has been installation-tested yet.
-3. For an image-only generator, first use a text-capable AI to compose the final image prompt, then submit that prompt using the generator's actual settings.
+- [中文 Prompt](PROMPT.zh-CN.md) · [English Prompt](PROMPT.en.md)
+- [Standalone skill](SKILL.md) · [Art direction index](references/ART_DIRECTION.md)
+- [Example briefs](examples/BRIEFS.md)
 
-Try: “Create a 16:9 text-free dawn mountain hero image with copy space at left.” Or “Design a product photo of an unbranded matte white earbud case, square crop.”
-
-No API key or external script is bundled. Generation depends on host capabilities and may consume the host's usage quota. This is an experimental release candidate, not publicly released or licensed for redistribution yet. No measured improvement claim.
+Paste the prompt into an AI and append a request, or load this directory through a compatible host's documented mechanism. Actual generation depends on tools. No external scripts, API keys or paid service are bundled. This is an unpublished alpha candidate, not tested for model uplift or installation compatibility. Licensing pending.
