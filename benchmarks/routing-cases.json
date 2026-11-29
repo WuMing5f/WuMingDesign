@@ -1,0 +1,142 @@
+[
+  {
+    "id": "T01",
+    "brief": "把这篇文章做成五张小红书图文",
+    "expected_primary": "wuming-social-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T02",
+    "brief": "制作公众号文章封面",
+    "expected_primary": "wuming-social-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T03",
+    "brief": "制作读书会活动海报，文字如下",
+    "expected_primary": "wuming-poster-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T04",
+    "brief": "设计招聘宣传海报",
+    "expected_primary": "wuming-poster-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T05",
+    "brief": "做一个可运行的个人网站",
+    "expected_primary": "wuming-web-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T06",
+    "brief": "美化现有官网，保留导航和功能",
+    "expected_primary": "wuming-web-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T07",
+    "brief": "把报告做成八页可编辑PPT",
+    "expected_primary": "wuming-slide-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T08",
+    "brief": "PPT中加入产业链图，其他页不变",
+    "expected_primary": "wuming-slide-design",
+    "notes": "secondary infographic checks",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T09",
+    "brief": "用一张可编辑图解释流程",
+    "expected_primary": "wuming-infographic",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T10",
+    "brief": "把给定数据制作成柱状图",
+    "expected_primary": "wuming-infographic",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T11",
+    "brief": "生成山水壁纸",
+    "expected_primary": "wuming-image-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T12",
+    "brief": "替换商品照片背景，不改商品",
+    "expected_primary": "wuming-image-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T13",
+    "brief": "生成无字耳机电商主图",
+    "expected_primary": "wuming-image-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T14",
+    "brief": "画一张水墨插画",
+    "expected_primary": "wuming-image-design",
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T15",
+    "brief": "网站首页需要一张活动海报，网站和海报都要",
+    "expected_primary": "wuming-web-design",
+    "notes": "secondary poster deliverable",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T16",
+    "brief": "总结这篇文章，不需要图",
+    "expected_primary": null,
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T17",
+    "brief": "计算两组财务数据差值",
+    "expected_primary": null,
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T18",
+    "brief": "解释怎么安装Python",
+    "expected_primary": null,
+    "notes": null,
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T19",
+    "brief": "做一张社媒活动宣传海报",
+    "expected_primary": "wuming-poster-design",
+    "notes": "primary standalone event poster",
+    "status": "NOT_RUN"
+  },
+  {
+    "id": "T20",
+    "brief": "制作一张解释技术架构的公众号文章封面",
+    "expected_primary": "wuming-social-design",
+    "notes": "primary article cover",
+    "status": "NOT_RUN"
+  }
+]

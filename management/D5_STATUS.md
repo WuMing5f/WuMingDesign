@@ -1,0 +1,3 @@
+# D5 — Everyday Design candidates
+
+Status: review candidate. Added five high-frequency specialist instruction skills plus Design Master, each with a copyable Chinese prompt and usage example. Image Design from D4 remains the sixth specialist. 20 routing fixtures and cross-model pilot protocol added. No automatic routing, model uplift, platform installation, visual generation or functional artifact execution tested in this stage. Product scope prioritizes daily tasks; separate product/photo/brand/app skills deferred. D1–D4 remain prerequisites. No public release, purchases, or license approval.
