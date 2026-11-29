@@ -1,3 +1,3 @@
-# Image Design — planned
+# Image Design
 
-Inputs: subject, purpose, audience, dimensions, desired mood, constraints, reference rights. Workflow: interpret brief, choose style, build prompt, generate using available image tool, inspect fidelity and artifacts, iterate, deliver image and reusable prompt when actually available. If no image tool exists, provide prompt only and disclose limitation. No automatic collection of user assets. Deliverable for D3: validated SKILL.md, references, examples and tests. Not installable yet.
+The experimental implementation is now at [../wuming-image-design](../wuming-image-design/README.md). This earlier path remains a pointer to avoid duplicate skill IDs. No platform or visual uplift tests have been completed.
