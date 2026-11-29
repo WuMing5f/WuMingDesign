@@ -1,0 +1,3 @@
+# D2 — Visual Atlas
+
+Status: PARTIAL / textual draft ready for review. 12 original style records and 30 parameterized prompt templates, indexes, machine-readable catalog, guidance and visual evaluation protocol. No generated specimens or runtime tests yet; no external assets, purchases, or public releases. D1 PR #1 remains unmerged; D2 branches from its reviewed commit for isolated review. Merge D1 first and retarget D2 to main if needed, especially after squash merge. D2 full acceptance requires evidence and owner approval. D3 may prototype against draft assets but must not claim validated quality.

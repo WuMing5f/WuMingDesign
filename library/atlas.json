@@ -1,0 +1,541 @@
+{
+  "version": "0.1.0",
+  "status": "draft",
+  "styles": [
+    {
+      "id": "S01",
+      "slug": "oriental-ink",
+      "name_zh": "东方水墨",
+      "name_en": "Oriental Ink",
+      "palette": [
+        "#F3EEE3",
+        "#292C29",
+        "#829087",
+        "#A64B36"
+      ],
+      "path": "styles/oriental-ink.md",
+      "status": "draft"
+    },
+    {
+      "id": "S02",
+      "slug": "swiss-grid",
+      "name_zh": "瑞士国际主义",
+      "name_en": "Swiss Grid",
+      "palette": [
+        "#F5F4F0",
+        "#171719",
+        "#D83932",
+        "#A7A7A4"
+      ],
+      "path": "styles/swiss-grid.md",
+      "status": "draft"
+    },
+    {
+      "id": "S03",
+      "slug": "wabi-sabi",
+      "name_zh": "侘寂自然",
+      "name_en": "Wabi-sabi",
+      "palette": [
+        "#E8DFCF",
+        "#514C42",
+        "#A49B85",
+        "#B8B8A0"
+      ],
+      "path": "styles/wabi-sabi.md",
+      "status": "draft"
+    },
+    {
+      "id": "S04",
+      "slug": "bauhaus",
+      "name_zh": "包豪斯几何",
+      "name_en": "Bauhaus Geometry",
+      "palette": [
+        "#F2E8D6",
+        "#222528",
+        "#C74737",
+        "#E2B53C",
+        "#315A91"
+      ],
+      "path": "styles/bauhaus.md",
+      "status": "draft"
+    },
+    {
+      "id": "S05",
+      "slug": "nordic",
+      "name_zh": "北欧极简",
+      "name_en": "Nordic Minimal",
+      "palette": [
+        "#F7F6F1",
+        "#303A36",
+        "#A0B1A2",
+        "#DAC6AD"
+      ],
+      "path": "styles/nordic.md",
+      "status": "draft"
+    },
+    {
+      "id": "S06",
+      "slug": "editorial",
+      "name_zh": "杂志编辑风",
+      "name_en": "Editorial",
+      "palette": [
+        "#F4EFE7",
+        "#22201F",
+        "#8C453D",
+        "#B3AAA0"
+      ],
+      "path": "styles/editorial.md",
+      "status": "draft"
+    },
+    {
+      "id": "S07",
+      "slug": "celestial",
+      "name_zh": "星河电影叙事",
+      "name_en": "Celestial Cinema",
+      "palette": [
+        "#101E2B",
+        "#C6A46C",
+        "#85949B",
+        "#EEEAE1"
+      ],
+      "path": "styles/celestial.md",
+      "status": "draft"
+    },
+    {
+      "id": "S08",
+      "slug": "brutalist",
+      "name_zh": "粗野主义",
+      "name_en": "Brutalist",
+      "palette": [
+        "#E9E8E2",
+        "#191919",
+        "#D7F24B",
+        "#777777"
+      ],
+      "path": "styles/brutalist.md",
+      "status": "draft"
+    },
+    {
+      "id": "S09",
+      "slug": "retro-future",
+      "name_zh": "复古未来",
+      "name_en": "Retro Futurism",
+      "palette": [
+        "#E8DCC4",
+        "#152E3D",
+        "#D26F42",
+        "#628F94"
+      ],
+      "path": "styles/retro-future.md",
+      "status": "draft"
+    },
+    {
+      "id": "S10",
+      "slug": "natural-history",
+      "name_zh": "自然博物",
+      "name_en": "Natural History",
+      "palette": [
+        "#F3EDDB",
+        "#373D32",
+        "#7C8B66",
+        "#A77D4C"
+      ],
+      "path": "styles/natural-history.md",
+      "status": "draft"
+    },
+    {
+      "id": "S11",
+      "slug": "tech-minimal",
+      "name_zh": "科技极简",
+      "name_en": "Tech Minimal",
+      "palette": [
+        "#11171C",
+        "#F1F4F4",
+        "#8498A8",
+        "#62B8B3"
+      ],
+      "path": "styles/tech-minimal.md",
+      "status": "draft"
+    },
+    {
+      "id": "S12",
+      "slug": "art-deco",
+      "name_zh": "装饰艺术",
+      "name_en": "Art Deco",
+      "palette": [
+        "#172E32",
+        "#D6B77D",
+        "#F2E9D7",
+        "#763F39"
+      ],
+      "path": "styles/art-deco.md",
+      "status": "draft"
+    }
+  ],
+  "prompts": [
+    {
+      "id": "P01",
+      "slug": "celestial-landscape",
+      "style": "S07",
+      "scenario": "landscape",
+      "path": "prompts/celestial-landscape.md",
+      "variables": [
+        "subject",
+        "time_of_day",
+        "text_side"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P02",
+      "slug": "ink-landscape",
+      "style": "S01",
+      "scenario": "landscape",
+      "path": "prompts/ink-landscape.md",
+      "variables": [
+        "subject",
+        "accent"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P03",
+      "slug": "quiet-interior",
+      "style": "S03",
+      "scenario": "interior",
+      "path": "prompts/quiet-interior.md",
+      "variables": [
+        "subject",
+        "material"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P04",
+      "slug": "nordic-lifestyle",
+      "style": "S05",
+      "scenario": "lifestyle",
+      "path": "prompts/nordic-lifestyle.md",
+      "variables": [
+        "subject",
+        "accent"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P05",
+      "slug": "product-hero",
+      "style": "S11",
+      "scenario": "product",
+      "path": "prompts/product-hero.md",
+      "variables": [
+        "product",
+        "placement"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P06",
+      "slug": "beauty-still-life",
+      "style": "S06",
+      "scenario": "product",
+      "path": "prompts/beauty-still-life.md",
+      "variables": [
+        "product",
+        "prop"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P07",
+      "slug": "food-editorial",
+      "style": "S05",
+      "scenario": "product",
+      "path": "prompts/food-editorial.md",
+      "variables": [
+        "food"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P08",
+      "slug": "botanical-packaging",
+      "style": "S10",
+      "scenario": "packaging",
+      "path": "prompts/botanical-packaging.md",
+      "variables": [
+        "product",
+        "plant",
+        "copy"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P09",
+      "slug": "deco-packaging",
+      "style": "S12",
+      "scenario": "packaging",
+      "path": "prompts/deco-packaging.md",
+      "variables": [
+        "product",
+        "copy"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P10",
+      "slug": "apparel-editorial",
+      "style": "S06",
+      "scenario": "fashion",
+      "path": "prompts/apparel-editorial.md",
+      "variables": [
+        "garment",
+        "setting"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P11",
+      "slug": "swiss-event-poster",
+      "style": "S02",
+      "scenario": "poster",
+      "path": "prompts/swiss-event-poster.md",
+      "variables": [
+        "title",
+        "details"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P12",
+      "slug": "bauhaus-poster",
+      "style": "S04",
+      "scenario": "poster",
+      "path": "prompts/bauhaus-poster.md",
+      "variables": [
+        "theme",
+        "title"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P13",
+      "slug": "brutalist-poster",
+      "style": "S08",
+      "scenario": "poster",
+      "path": "prompts/brutalist-poster.md",
+      "variables": [
+        "event",
+        "copy"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P14",
+      "slug": "retro-space-poster",
+      "style": "S09",
+      "scenario": "poster",
+      "path": "prompts/retro-space-poster.md",
+      "variables": [
+        "theme",
+        "title"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P15",
+      "slug": "deco-event-poster",
+      "style": "S12",
+      "scenario": "poster",
+      "path": "prompts/deco-event-poster.md",
+      "variables": [
+        "event",
+        "copy"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P16",
+      "slug": "book-cover",
+      "style": "S06",
+      "scenario": "cover",
+      "path": "prompts/book-cover.md",
+      "variables": [
+        "title",
+        "theme",
+        "author"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P17",
+      "slug": "science-cover",
+      "style": "S09",
+      "scenario": "cover",
+      "path": "prompts/science-cover.md",
+      "variables": [
+        "topic"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P18",
+      "slug": "social-cover",
+      "style": "S02",
+      "scenario": "social",
+      "path": "prompts/social-cover.md",
+      "variables": [
+        "topic",
+        "title"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P19",
+      "slug": "knowledge-illustration",
+      "style": "S10",
+      "scenario": "illustration",
+      "path": "prompts/knowledge-illustration.md",
+      "variables": [
+        "concept",
+        "components"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P20",
+      "slug": "concept-diagram",
+      "style": "S02",
+      "scenario": "infographic",
+      "path": "prompts/concept-diagram.md",
+      "variables": [
+        "topic",
+        "relations"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P21",
+      "slug": "timeline",
+      "style": "S06",
+      "scenario": "infographic",
+      "path": "prompts/timeline.md",
+      "variables": [
+        "topic",
+        "events"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P22",
+      "slug": "web-hero-nature",
+      "style": "S07",
+      "scenario": "web",
+      "path": "prompts/web-hero-nature.md",
+      "variables": [
+        "brand",
+        "subject",
+        "text_side"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P23",
+      "slug": "web-editorial",
+      "style": "S06",
+      "scenario": "web",
+      "path": "prompts/web-editorial.md",
+      "variables": [
+        "brand",
+        "audience",
+        "goal"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P24",
+      "slug": "web-saas",
+      "style": "S11",
+      "scenario": "web",
+      "path": "prompts/web-saas.md",
+      "variables": [
+        "product",
+        "audience",
+        "action"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P25",
+      "slug": "web-commerce",
+      "style": "S05",
+      "scenario": "web",
+      "path": "prompts/web-commerce.md",
+      "variables": [
+        "product_category",
+        "facts"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P26",
+      "slug": "app-focus",
+      "style": "S05",
+      "scenario": "app",
+      "path": "prompts/app-focus.md",
+      "variables": [
+        "task",
+        "action"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P27",
+      "slug": "app-research",
+      "style": "S02",
+      "scenario": "app",
+      "path": "prompts/app-research.md",
+      "variables": [
+        "task",
+        "content"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P28",
+      "slug": "brand-symbol",
+      "style": "S04",
+      "scenario": "brand",
+      "path": "prompts/brand-symbol.md",
+      "variables": [
+        "brand",
+        "values"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P29",
+      "slug": "brand-system",
+      "style": "S12",
+      "scenario": "brand",
+      "path": "prompts/brand-system.md",
+      "variables": [
+        "brand",
+        "sector"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "P30",
+      "slug": "image-restyle",
+      "style": "S03",
+      "scenario": "editing",
+      "path": "prompts/image-restyle.md",
+      "variables": [
+        "reference",
+        "change"
+      ],
+      "status": "draft"
+    }
+  ]
+}
