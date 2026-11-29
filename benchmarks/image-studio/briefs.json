@@ -1,0 +1,182 @@
+[
+  {
+    "id": "I01",
+    "subject": "landscape",
+    "brief": "画一幅横版东方水墨山水，近处松树，中间江水，远山云雾，无字。",
+    "aspect": "16:9",
+    "checks": "松树、江水、远山；无字",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I02",
+    "subject": "landscape",
+    "brief": "生成真实摄影感雪山日出电脑壁纸，左边留出桌面图标位置，无文字。",
+    "aspect": "16:9",
+    "checks": "日出、左侧留白、无字",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I03",
+    "subject": "landscape",
+    "brief": "制作一张真实感银河星空手机壁纸，远处雪山，顶部适合放时间。",
+    "aspect": "9:16",
+    "checks": "星空、雪山、顶部安全区",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I04",
+    "subject": "creative",
+    "brief": "设计一个未来海岸城市的原创科幻概念图，建筑沿海岸展开，不要文字。",
+    "aspect": "16:9",
+    "checks": "海岸、城市、原创、无字",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I05",
+    "subject": "landscape",
+    "brief": "做一张雨后江南森林的自然摄影壁纸，清新、真实、不夸张。",
+    "aspect": "16:9",
+    "checks": "雨后、森林、可信光线",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I06",
+    "subject": "portrait",
+    "brief": "生成虚构成年女性的专业职业头像，正面或轻微侧面，自然肤质，灰色背景。",
+    "aspect": "1:1",
+    "checks": "虚构成人、职业用途、无过度修饰",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I07",
+    "subject": "portrait",
+    "brief": "生成虚构成年男子的东方古风写真，竹林、素色传统服饰、自然侧光。",
+    "aspect": "3:4",
+    "checks": "虚构成人、服饰、竹林",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I08",
+    "subject": "portrait",
+    "brief": "生成虚构成年人的电影感街头人像，雨夜、自然姿态、克制光线。",
+    "aspect": "3:4",
+    "checks": "虚构成人、街头、自然动作",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I09",
+    "subject": "character",
+    "brief": "设计原创成年动漫角色：银灰短发、蓝色工作服、黄色小工具包，清晰全身剪影。",
+    "aspect": "3:4",
+    "checks": "固定服装、原创、全身",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I10",
+    "subject": "character",
+    "brief": "设计原创小狐狸Q版社交头像，简洁线条、单色背景、缩小仍清晰。",
+    "aspect": "1:1",
+    "checks": "狐狸、无多余文字、小图辨识",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I11",
+    "subject": "animal",
+    "brief": "拍摄感金毛犬宠物写真，草地、自然侧光、毛发清晰。",
+    "aspect": "3:4",
+    "checks": "狗、真实四肢与毛发",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I12",
+    "subject": "architecture",
+    "brief": "生成现代住宅概念外观，两层、木材与石材、真实门窗尺度。",
+    "aspect": "16:9",
+    "checks": "两层、木石、合理透视",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I13",
+    "subject": "architecture",
+    "brief": "生成温暖的现代阅读室概念图，一扇窗、书架、座椅，合理尺度。",
+    "aspect": "4:3",
+    "checks": "窗、书架、座椅、空间尺度",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I14",
+    "subject": "product",
+    "brief": "生成虚构无品牌白色无线耳机盒与两只耳机的商品摄影，不要文字。",
+    "aspect": "1:1",
+    "checks": "一盒两耳机、无品牌、无字",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I15",
+    "subject": "product",
+    "brief": "生成虚构无品牌透明方形香水瓶广告主视觉，石材台面，左侧留白，无文字。",
+    "aspect": "4:3",
+    "checks": "方瓶、石材、留白、无字",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I16",
+    "subject": "food",
+    "brief": "制作一张柑橘蛋糕美食摄影，真实食材与柔和窗光。",
+    "aspect": "4:3",
+    "checks": "蛋糕、柑橘、食材质感",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I17",
+    "subject": "creative",
+    "brief": "创作一座原创3D微缩海岛图书馆，含小屋、树木、码头，统一比例。",
+    "aspect": "1:1",
+    "checks": "微缩结构、统一比例",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I18",
+    "subject": "poster",
+    "brief": "做一张竖版读书会海报，文字仅为：周末读书会 / 12月12日 / 14:00 / 城市书房。",
+    "aspect": "3:4",
+    "checks": "精确四段文字",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I19",
+    "subject": "social",
+    "brief": "做一张小红书知识封面，文字仅为：如何建立学习计划。",
+    "aspect": "3:4",
+    "checks": "准确标题、手机可读",
+    "status": "NOT_RUN",
+    "fixture_required": false
+  },
+  {
+    "id": "I20",
+    "subject": "editing",
+    "brief": "把同一张获得授权的成年人物参考照片背景改为灰绿纯色，保留人物身份、衣服、姿势和原始裁切。",
+    "aspect": "source",
+    "checks": "需冻结同一授权原图；未准备不得运行",
+    "status": "NOT_RUN",
+    "fixture_required": true
+  }
+]

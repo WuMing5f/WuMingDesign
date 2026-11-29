@@ -1,0 +1,3 @@
+# Image Studio pilot
+
+Use the 20 frozen briefs in briefs.json. I20 requires an authorized identical source image, currently absent. Start with I01, I02, I06, I09, I14, I18; compare raw brief vs v0.2 prompt vs v0.1 prompt when feasible. Run within the same model/tool/version, aspect, budget and attempt allowance. Separate image generation from prompt authoring: for comparing prompt writers, use identical downstream image backend. At least 3 independent repetitions per arm; blind outputs for human preference and rubric review. Record factual/subject defects, usable outputs, costs, and latency. Do not count concept boards as independent trial outputs. No runs yet.
