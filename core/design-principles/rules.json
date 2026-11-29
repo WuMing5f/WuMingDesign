@@ -1,0 +1,182 @@
+[
+  {
+    "id": "R01",
+    "area": "Brief",
+    "rule": "Identify the audience, intended action, medium, required content, and hard constraints before choosing aesthetics.",
+    "check": "If unknown but reversible, state a reasonable assumption and proceed; ask only for a blocking requirement."
+  },
+  {
+    "id": "R02",
+    "area": "Brief",
+    "rule": "Distinguish a visual concept, an executable interface, an editable diagram, and a production asset.",
+    "check": "Deliver the requested medium; never substitute a screenshot for working functionality."
+  },
+  {
+    "id": "R03",
+    "area": "Hierarchy",
+    "rule": "Choose one primary focal point and rank secondary information by importance.",
+    "check": "Squint or reduce the image to thumbnail size: the primary subject should still dominate."
+  },
+  {
+    "id": "R04",
+    "area": "Hierarchy",
+    "rule": "Create contrast using scale, weight, position, density, and luminance before adding decoration.",
+    "check": "Remove competing large headings, badges, and bright accents."
+  },
+  {
+    "id": "R05",
+    "area": "Composition",
+    "rule": "Choose a composition appropriate to the message: centered for ritual or product focus; asymmetric for editorial energy; sequential for explanations.",
+    "check": "Every element must participate in the chosen reading order."
+  },
+  {
+    "id": "R06",
+    "area": "Composition",
+    "rule": "Use deliberate negative space and a consistent alignment system.",
+    "check": "Check for accidental near-alignments, tangencies and cramped edges."
+  },
+  {
+    "id": "R07",
+    "area": "Composition",
+    "rule": "Plan crop and safe regions for the target aspect ratio, plus mobile or social variants when required.",
+    "check": "Keep important subjects, text and marks away from likely clipping."
+  },
+  {
+    "id": "R08",
+    "area": "Composition",
+    "rule": "Use scale relationships and foreground/middle/background depth only when they help communicate the subject.",
+    "check": "Do not add layers merely to make a design look elaborate."
+  },
+  {
+    "id": "R09",
+    "area": "Color",
+    "rule": "Define a dominant surface, readable foreground, and intentional accent; introduce extra colors only for a clear semantic or artistic reason.",
+    "check": "Check whether the design remains understandable without color."
+  },
+  {
+    "id": "R10",
+    "area": "Color",
+    "rule": "Control luminance and saturation contrast independently.",
+    "check": "For functional web text use WCAG AA contrast targets: 4.5:1 for normal text and 3:1 for large text; measure when possible."
+  },
+  {
+    "id": "R11",
+    "area": "Color",
+    "rule": "Select palette from subject, audience and brand instead of defaulting to fashionable purple, gold, or blue.",
+    "check": "Use style palettes as candidates, not mandates."
+  },
+  {
+    "id": "R12",
+    "area": "Typography",
+    "rule": "Choose typography for language, tone and reading conditions; check script coverage and font availability.",
+    "check": "Avoid faux lettering and arbitrary display fonts for long body copy."
+  },
+  {
+    "id": "R13",
+    "area": "Typography",
+    "rule": "Set explicit roles for headline, body, labels and data; use consistent line spacing and widths.",
+    "check": "Test at intended size, not only enlarged desktop previews."
+  },
+  {
+    "id": "R14",
+    "area": "Typography",
+    "rule": "Keep exact supplied wording intact; reserve separate text layers when image rendering cannot preserve it.",
+    "check": "Verify spelling, numerals and CJK characters; do not invent filler copy."
+  },
+  {
+    "id": "R15",
+    "area": "Typography",
+    "rule": "Use a small coherent family of type styles, varying size and weight only when they encode hierarchy.",
+    "check": "Exceptions are allowed when the brief demands expressive typography."
+  },
+  {
+    "id": "R16",
+    "area": "Style",
+    "rule": "Derive visual direction from communicative intent and context, not the creator's personal style.",
+    "check": "Offer meaningfully different concepts when the user requests options."
+  },
+  {
+    "id": "R17",
+    "area": "Style",
+    "rule": "Describe visual mechanisms instead of relying on vague adjectives such as premium, cinematic or beautiful.",
+    "check": "Specify composition, palette, materials, lighting and hierarchy."
+  },
+  {
+    "id": "R18",
+    "area": "Style",
+    "rule": "Combine influences only when their visual mechanisms are compatible.",
+    "check": "Choose one main direction; reject conflicting styles rather than stacking style names."
+  },
+  {
+    "id": "R19",
+    "area": "Photography",
+    "rule": "Set subject scale, viewpoint, lighting direction, shadow behavior and background role.",
+    "check": "Inspect perspective, contact shadows, anatomy, reflections and physical consistency."
+  },
+  {
+    "id": "R20",
+    "area": "Photography",
+    "rule": "Preserve reference product geometry, logos, proportions and identity where required.",
+    "check": "Never invent specifications, packaging claims, or endorsements."
+  },
+  {
+    "id": "R21",
+    "area": "Materials",
+    "rule": "Use texture, grain and gloss to reinforce material identity and intended mood.",
+    "check": "Avoid uniform artificial gloss, oversharpening and incoherent texture scale."
+  },
+  {
+    "id": "R22",
+    "area": "Interface",
+    "rule": "Make information architecture and primary actions clear before decorating the UI.",
+    "check": "Check navigation, states, labels and predictable interactions."
+  },
+  {
+    "id": "R23",
+    "area": "Interface",
+    "rule": "Design responsive behavior, content overflow, keyboard focus and semantic structure when producing functional UI.",
+    "check": "Test narrow and wide layouts; report untested behavior honestly."
+  },
+  {
+    "id": "R24",
+    "area": "Interface",
+    "rule": "Use cards, gradients, shadows and animation only when they serve a hierarchy or interaction purpose.",
+    "check": "Avoid repetitive bento grids, ornamental dashboard metrics and motion that obscures content."
+  },
+  {
+    "id": "R25",
+    "area": "Information",
+    "rule": "Preserve factual relationships, data values, direction of arrows and source uncertainty.",
+    "check": "Use editable vector or structured data when precision is essential; do not treat generated pixels as verified evidence."
+  },
+  {
+    "id": "R26",
+    "area": "Brand",
+    "rule": "Apply supplied brand constraints consistently across touchpoints without inventing trademark clearance.",
+    "check": "Prefer original visual mechanisms to copying recognizable marks."
+  },
+  {
+    "id": "R27",
+    "area": "Critique",
+    "rule": "Judge output against the original brief, not against the elegance of the prompt.",
+    "check": "Name observable defects, severity, and a concrete correction."
+  },
+  {
+    "id": "R28",
+    "area": "Critique",
+    "rule": "Revise the highest-impact defect first, protecting elements already correct.",
+    "check": "Limit revision scope for image editing; avoid unrelated changes."
+  },
+  {
+    "id": "R29",
+    "area": "Capability",
+    "rule": "Use only available tools and supported parameters; distinguish generated assets, design instructions and mockups.",
+    "check": "Do not claim execution, inspection, or model settings that cannot be observed."
+  },
+  {
+    "id": "R30",
+    "area": "Rights",
+    "rule": "Respect reference permissions, privacy and source provenance; archive only authorized assets.",
+    "check": "Record uncertainty and do not infer commercial rights from public availability."
+  }
+]

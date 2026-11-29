@@ -1,0 +1,7 @@
+# WUMING Design Benchmark — protocol v0.1.0
+
+Goal: test whether instructions improve real artifacts across model/tool combinations. Compare A (raw brief), B (same brief + universal prompt), C (same brief + installed skill where supported), and optional D (reviewed third-party comparator). Hold model/version, brief, tool, output format, number of attempts, and generation budget constant. Record added prompt tokens and latency separately. If evaluating critique/iteration, use equal iteration allowance; separate single-pass and iterative experiments.
+
+Run at least 3 independent repetitions per arm per brief in a fresh session; randomize order and anonymize labels for at least 2 independent human raters. Reuse paired seed only when supported and record actual settings. Report paired preference rate (ties separately), mean rubric differences, failures, rater disagreement, uncertainty and cost. Do not exclude failures or cherry-pick outputs. Analyze by task and model before any aggregate. Separate prompt-only, image generation and functional code tasks. No conclusions from one model generalize automatically.
+
+Initial pilot: six briefs in briefs.json. With 2 models, 2 arms, 6 tasks, 3 repeats = 72 attempted outputs if every combination supports the task; unsupported combinations are declared before testing. No runs completed. Target gate for pilot: no increase in critical failures and a majority of blinded paired preferences favor WUMING; this is a screening threshold, not proof of significance. Larger follow-up required.
