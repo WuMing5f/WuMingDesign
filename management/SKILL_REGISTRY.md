@@ -1,11 +1,14 @@
 # Skill registry
 
-| ID | Version | Status | Target |
-|---|---|---|---|
-| wuming-design-core | 0.1.0 | Experimental, not runtime-tested | Portable design instructions |
-| wuming-image-design | 0.1.0-alpha | Candidate; not runtime-tested or released | Image generation with supported tools |
-| wuming-web-design | 0.0.0 | Planned | Visual web design and implementation |
-| wuming-poster-design | — | Backlog | Posters and covers |
-| wuming-infographic | — | Backlog | Information design |
+| ID | Version | Status |
+|---|---|---|
+| wuming-design-core | 0.1.0-alpha | Experimental; not runtime-tested |
+| wuming-image-design | 0.1.0-alpha | Experimental; not runtime-tested |
+| wuming-design-master | 0.1.0-alpha | Experimental; not runtime-tested |
+| wuming-social-design | 0.1.0-alpha | Experimental; not runtime-tested |
+| wuming-poster-design | 0.1.0-alpha | Experimental; not runtime-tested |
+| wuming-web-design | 0.1.0-alpha | Experimental; not runtime-tested |
+| wuming-slide-design | 0.1.0-alpha | Experimental; not runtime-tested |
+| wuming-infographic | 0.1.0-alpha | Experimental; not runtime-tested |
 
-No production-ready release or platform compatibility claim.
+Product photography and targeted editing are covered by Image Design initially. Brand and App standalone skills are deferred. No public release or compatibility claim.

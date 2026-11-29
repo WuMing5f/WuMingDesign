@@ -1,0 +1,7 @@
+# Everyday Design cross-model pilot
+
+Routing: use routing-cases.json in fresh sessions on each target host. Log actual selected skill(s), whether triggered/loaded (observable evidence only), wrong activation, missed activation, primary format and latency. Report accuracy and false activation separately. Compare against expected route, note reasonable ambiguities before scoring.
+
+Quality pilot: one fixed brief per each of the six specialist workflows, using the example briefs in the corresponding README (Image Design use existing B02). Freeze any source content, dimensions, exact text, target formats and model version before running. For source-dependent cases prepare identical source fixtures before execution; do not invent missing source input during trials. Arms A raw brief, B same brief + specialist prompt, C same brief + installed skill where observable, D optional audited competitor. Use identical tool, model and allowed attempt budget; at least three independent fresh sessions per arm. Separate first-pass from iterative tests. Run two eligible model/host combinations first; do not score unsupported formats as aesthetic failures, but report unavailable capability separately. Blind human reviewers to arm and model where feasible; track paired preference, rubric, critical defects, usable deliverable rate, cost and latency, including failed outputs. No runs yet.
+
+Public claims require actual samples, protocol, model/version and honest limitations. Gallery concept art is not benchmark evidence.
