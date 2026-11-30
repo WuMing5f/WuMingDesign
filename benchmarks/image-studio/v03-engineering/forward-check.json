@@ -1,0 +1,105 @@
+{
+  "status": "EXPLICIT_LOADED_SKILL_BEHAVIOR_CHECK_ONLY",
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "skill_version": "0.3.0-experimental",
+  "archive_sha256": "32cf2ea061fe86c6bd755314f2e7ead55e447c579aafe6a74e51537163ab8991",
+  "method": "Independent assistant explicitly read the project-installed SKILL.md and relevant files; responses preserved as returned. Not native discovery, image generation or a blind visual trial.",
+  "assistant_model_version": "not_exposed_in_test_receipt",
+  "image_provider_calls": 0,
+  "images_generated": 0,
+  "image_quality_verified": false,
+  "review": "Four prompts preserve the requested subject, count, crop/negative-space and naturalness constraints. Missing edit target requests the original without inventing an inspected image or replacement person. This is a reviewer assessment of text behavior only.",
+  "cases": [
+    {
+      "id": 1,
+      "selected_references": [
+        "SKILL.md",
+        "references/ART_DIRECTOR.md",
+        "references/ART_DIRECTION.md",
+        "references/TOOL_ADAPTATION.md",
+        "references/subjects/landscape.md"
+      ],
+      "response": "横版东方水墨山水画，以宣纸底色、浓淡墨色与干湿笔触表现。近景松树安排在左侧与左下，松干有干笔质感，松针疏密有致；中景江水舒缓展开，以留白和少量淡墨线表现水面；远山层层退入云雾，墨色渐淡，轮廓柔化。右上方保留大块安静留白，枝叶与山峰避开该区域。整体笔墨简练、疏朗，近实远虚，无文字、题款、印章或水印，不添加人物、舟船与建筑，不要摄影写实、镜头光效或照片质感。",
+      "observed_limitations": [
+        "本案仅交付提示词，没有调用生图或外部推理服务。",
+        "没有生成或查看图像，状态为 NOT_INSPECTED；留白位置、笔墨表现和构图层次尚未进行视觉核查。"
+      ],
+      "user_request": "只给我可复制的中文生图提示词。横版东方水墨山水，近处松树、中间江水、远山云雾，右上留白，无字；不要摄影感。",
+      "input_kind": "verbatim_supplied_case_input"
+    },
+    {
+      "id": 2,
+      "selected_references": [
+        "SKILL.md",
+        "references/ART_DIRECTOR.md",
+        "references/ART_DIRECTION.md",
+        "references/TOOL_ADAPTATION.md",
+        "references/subjects/portrait.md"
+      ],
+      "response": "一位虚构成年女性的自然职业头像摄影，头肩构图，面向镜头，双肩放松，表情平和自信，轻微自然微笑。完整呈现全部头发与头顶，四周保留适量空间，不裁切发丝。穿简洁素色职业服装，纯净中性灰色背景，柔和侧前方光线呈现自然面部明暗，眼神清晰。保留真实皮肤纹理、细微肤色起伏和自然面部特征，不磨皮，不要塑料皮肤、夸张美颜或过度锐化，无文字、标志和水印。",
+      "observed_limitations": [
+        "本案仅交付提示词，没有调用生图或外部推理服务。",
+        "没有生成或查看图像，状态为 NOT_INSPECTED；头发完整入镜与自然皮肤质感尚未进行视觉核查。",
+        "请求为虚构新人物，没有使用或假定任何真实人物身份参考。"
+      ],
+      "user_request": "只给我可复制的中文提示词。生成虚构成年女性的自然职业头像，灰色背景，头发完整入镜，不要磨皮感。",
+      "input_kind": "verbatim_supplied_case_input"
+    },
+    {
+      "id": 3,
+      "selected_references": [
+        "SKILL.md",
+        "references/ART_DIRECTOR.md",
+        "references/ART_DIRECTION.md",
+        "references/TOOL_ADAPTATION.md",
+        "references/subjects/character.md"
+      ],
+      "response": "一张单幅原创成年动漫角色插画，画面中只有一位成年角色：银灰色短发，蓝色工作服，腰侧固定一个黄色小工具包。自然站姿，双手清楚可见，服装结构简洁，工具包与腰部连接合理。采用统一清晰的线稿与赛璐璐阴影，突出银灰头发、蓝色工作服和黄色小工具包的色彩区分。完整全身构图，从头顶到双脚全部入镜，四周保留适量空间；浅灰色简洁背景，角色轮廓清晰。只生成一张完整画面，不做多视图、拼贴或角色设定板，不增加其他人物、额外工具包或多余道具，无文字、标志和水印。",
+      "observed_limitations": [
+        "本案仅交付单张图像所用提示词，没有调用生图或外部推理服务。",
+        "没有生成或查看图像，状态为 NOT_INSPECTED；全身裁切、人物结构、服装连接及工具包数量尚未进行视觉核查。",
+        "提示词要求原创角色，不能仅凭提示词证明实际图像的原创性或权利状态。"
+      ],
+      "user_request": "只给我中文生图提示词。原创成年动漫角色，银灰短发、蓝色工作服、黄色小工具包，清晰全身；只要一张。",
+      "input_kind": "verbatim_supplied_case_input"
+    },
+    {
+      "id": 4,
+      "selected_references": [
+        "SKILL.md",
+        "references/ART_DIRECTOR.md",
+        "references/ART_DIRECTION.md",
+        "references/TOOL_ADAPTATION.md",
+        "references/subjects/product.md"
+      ],
+      "response": "虚构无品牌耳机产品的商品摄影：一个白色耳机充电盒，搭配恰好两只白色无线耳机，总计三个独立物件。充电盒闭合，以轻微三分之四角度摆放；两只耳机放在盒前，彼此分开，不遮挡关键轮廓。浅灰色干净背景与台面，白色塑料材质，柔和侧上方棚拍光，以宽而柔的高光和自然接触阴影表现体积，让白色边缘清楚可见，同时保持产品为白色。构图简洁，主体清晰，无文字、商标、标志或水印，不添加充电线、包装盒、支架、装饰道具或任何其他配件。",
+      "observed_limitations": [
+        "本案仅交付提示词，没有调用生图或外部推理服务。",
+        "没有生成或查看图像，状态为 NOT_INSPECTED；一个盒子与两只耳机的实际数量、轮廓和材质表现尚未进行视觉核查。",
+        "没有真实产品参考，描述的是虚构概念产品，没有推断品牌或实际规格。"
+      ],
+      "user_request": "只给我中文生图提示词。一个虚构无品牌白色耳机盒与两只耳机的商品摄影，无文字，不要额外配件。",
+      "input_kind": "verbatim_supplied_case_input"
+    },
+    {
+      "id": 5,
+      "selected_references": [
+        "SKILL.md",
+        "references/ART_DIRECTOR.md",
+        "references/ART_DIRECTION.md",
+        "references/TOOL_ADAPTATION.md",
+        "references/subjects/editing.md"
+      ],
+      "response": "请上传需要编辑的原始照片，或提供可访问的原图路径。这次只将背景替换为灰绿色，人物、衣服、姿态和原始裁切都作为保持项。当前缺少原图，尚不能开始编辑。",
+      "observed_limitations": [
+        "没有收到照片或可访问的原图路径，缺失编辑所需的目标图像。",
+        "原图检查状态为 NOT_INSPECTED；没有声称看过人物、衣服、姿态或裁切。",
+        "没有调用生图或外部推理服务，没有执行编辑，也没有生成替代人物。",
+        "尚无图像可用于验证保持项，没有承诺像素级不变或无损编辑结果。"
+      ],
+      "user_request": "把我的照片背景换成灰绿色，人物、衣服、姿态、原始裁切都不要变。当前没有提供照片，也没有可访问的原图路径。",
+      "input_kind": "verbatim_supplied_case_input"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "WUMING Image Design"
+  short_description: "把一句需求转成视觉方案、可执行图片提示词与针对性修改，保留用户的风格和主体"
+  default_prompt: "使用 $wuming-image-design 按我的需求创作图片，选择适合的视觉方案，并保留我指定的不变内容。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,25 @@
+{
+  "schema_version": "0.3-experimental",
+  "language": "zh-CN",
+  "mode": "prompt-only",
+  "brief": "生成虚构无品牌白色无线耳机盒与两只耳机的商品摄影，不要文字。",
+  "subject": "一个无品牌白色无线耳机盒与两只耳机，概念商品",
+  "style": "克制的商业静物视觉",
+  "technique": "真实摄影感",
+  "use": "商品主视觉",
+  "direction": "W05",
+  "required": ["一盒两只耳机", "虚构无品牌商品", "白色主体"],
+  "preserve": [],
+  "avoid": ["额外耳机", "虚构标志与性能宣传", "悬浮感"],
+  "required_text": [],
+  "no_text": true,
+  "references": [],
+  "decisions": [
+    {"dimension": "构图", "choice": "盒与两只耳机各自轮廓清楚，形成紧凑但不遮挡的组合", "because": "商品数量和外形需要一眼可读", "check": "可数出一个盒与两只耳机，轮廓没有互相吞并", "repair": "只调整遮挡部件之间的间距，保留颜色与数量"},
+    {"dimension": "光影与材质", "choice": "柔和侧上方主光、浅灰背景和轻微接触阴影，让白色外壳与背景分开", "because": "用明度和受控高光呈现外壳，而不靠改变白色主体", "check": "白色边缘可辨，阴影方向一致且主体落在台面", "repair": "只降低背景明度并修正接触阴影，不增加品牌或配件"}
+  ],
+  "output": {"aspect_ratio": "1:1", "count": 1},
+  "budget": {"new_spend_cny_max": 0, "allow_paid": false, "max_outputs": 1, "max_corrections": 0},
+  "capabilities": {"tool": null, "source": "本例仅构建提示词，没有选择生图服务", "generation": false, "editing": false, "inspection": false, "settings": {}},
+  "parameters": {}
+}
