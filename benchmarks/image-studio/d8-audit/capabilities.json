@@ -1,0 +1,47 @@
+[
+  {
+    "id": "builtin-image-tool",
+    "adapter": "manual-subscription",
+    "actual_model_version": null,
+    "actual_tool": "image_gen.imagegen",
+    "image_generation": true,
+    "new_session_per_run": null,
+    "remaining_images": null,
+    "incremental_cost_cny": null,
+    "settings": null,
+    "model_evidence": null,
+    "quota_evidence": null,
+    "cost_evidence": null,
+    "session_evidence": null
+  },
+  {
+    "id": "chatgpt-gemini-browser",
+    "adapter": "manual-subscription",
+    "actual_model_version": null,
+    "actual_tool": null,
+    "image_generation": null,
+    "new_session_per_run": null,
+    "remaining_images": null,
+    "incremental_cost_cny": null,
+    "settings": null,
+    "model_evidence": null,
+    "quota_evidence": null,
+    "cost_evidence": null,
+    "session_evidence": null
+  },
+  {
+    "id": "local-image-backend",
+    "adapter": "manual-subscription",
+    "actual_model_version": null,
+    "actual_tool": null,
+    "image_generation": false,
+    "new_session_per_run": null,
+    "remaining_images": null,
+    "incremental_cost_cny": null,
+    "settings": null,
+    "model_evidence": null,
+    "quota_evidence": null,
+    "cost_evidence": null,
+    "session_evidence": null
+  }
+]

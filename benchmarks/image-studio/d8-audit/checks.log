@@ -1,0 +1,182 @@
+Actual offline command transcript. All fixtures are software tests; provider/image calls: 0.
+
+$ node --version
+v26.5.0
+
+
+EXIT=0
+
+$ node --check scripts/wuming.mjs
+
+
+EXIT=0
+
+$ node --check scripts/image-evidence.mjs
+
+
+EXIT=0
+
+$ node scripts/wuming.mjs validate wuming-image-design
+{
+  "skills": [
+    "wuming-image-design"
+  ],
+  "errors": [],
+  "warnings": []
+}
+
+
+EXIT=0
+
+$ node --test scripts/image-evidence.test.mjs
+✔ frozen A/B inputs and four-task default plan do not leak WUMING into A (1.408ms)
+✔ valid synthetic-shaped records exercise admission, without becoming model evidence (3.8325ms)
+✔ nonexistent image cannot count as success (4.790541ms)
+✔ changed image hash is rejected (2.899917ms)
+✔ corrupt or truncated PNG bytes are rejected even with a matching file hash (2.099125ms)
+✔ actual dimensions and aspect are read from the original bytes (1.581209ms)
+✔ unverified and positive incremental costs are rejected (1.771917ms)
+✔ duplicate sessions cannot impersonate independent calls (2.29575ms)
+✔ actual model must match the planned version (1.474167ms)
+✔ submitted prompt must match its frozen arm (1.801375ms)
+✔ blank reviewer and undeclared blinding cannot produce preference totals (3.036583ms)
+✔ quality failures are retained instead of selecting only good generations (1.613125ms)
+✔ object key order does not create a false settings mismatch (3.552209ms)
+✔ legacy plans, changed plans, missing rows and foreign review pairs fail closed (4.949291ms)
+✔ exploratory and synthetic records cannot enter formal counts (1.494042ms)
+✔ paths outside the evidence directory and escaping symlinks are rejected (1.385208ms)
+✔ empty actual settings do not pass evidence admission (1.472042ms)
+✔ unknown manual access is blocked without making inference calls (1.292042ms)
+✔ image-only validation, pack, plan and summary run as actual CLI commands (228.866917ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 322.447625
+
+
+EXIT=0
+
+$ python3 scripts/check-image-package.py
+{
+  "status": "PASS",
+  "skill": "wuming-image-design",
+  "files": 26,
+  "relative_links": 25,
+  "archive_sha256": "4f8ab41df432217f6fe6009fa018a9b8a4a0baa411e06dd6f848f5d1a8f2f288",
+  "source_bytes_identical": true,
+  "relocated_install_files_verified": true,
+  "host_trigger_tested": false
+}
+
+
+EXIT=0
+
+$ node scripts/wuming.mjs probe benchmarks/image-studio/d8-audit/capabilities.json
+{
+  "budget_cny": 0,
+  "provider_calls": 0,
+  "mode": "image-generation-access-preflight",
+  "adapters": [
+    {
+      "id": "builtin-image-tool",
+      "adapter": "manual-subscription",
+      "status": "BLOCKED",
+      "blockers": [
+        "EXACT_MODEL_VERSION_UNVERIFIED",
+        "SESSION_ISOLATION_UNVERIFIED",
+        "EIGHT_SINGLE_IMAGE_RUNS_NOT_AVAILABLE",
+        "ZERO_INCREMENTAL_COST_UNVERIFIED",
+        "GENERATION_SETTINGS_UNVERIFIED",
+        "MODEL_EVIDENCE_MISSING_OR_INVALID",
+        "QUOTA_EVIDENCE_MISSING_OR_INVALID",
+        "COST_EVIDENCE_MISSING_OR_INVALID",
+        "SESSION_EVIDENCE_MISSING_OR_INVALID"
+      ],
+      "runtime_compatibility_tested": false
+    },
+    {
+      "id": "chatgpt-gemini-browser",
+      "adapter": "manual-subscription",
+      "status": "BLOCKED",
+      "blockers": [
+        "EXACT_MODEL_VERSION_UNVERIFIED",
+        "ACTUAL_IMAGE_TOOL_UNVERIFIED",
+        "IMAGE_GENERATION_UNVERIFIED",
+        "SESSION_ISOLATION_UNVERIFIED",
+        "EIGHT_SINGLE_IMAGE_RUNS_NOT_AVAILABLE",
+        "ZERO_INCREMENTAL_COST_UNVERIFIED",
+        "GENERATION_SETTINGS_UNVERIFIED",
+        "MODEL_EVIDENCE_MISSING_OR_INVALID",
+        "QUOTA_EVIDENCE_MISSING_OR_INVALID",
+        "COST_EVIDENCE_MISSING_OR_INVALID",
+        "SESSION_EVIDENCE_MISSING_OR_INVALID"
+      ],
+      "runtime_compatibility_tested": false
+    },
+    {
+      "id": "local-image-backend",
+      "adapter": "manual-subscription",
+      "status": "BLOCKED",
+      "blockers": [
+        "EXACT_MODEL_VERSION_UNVERIFIED",
+        "ACTUAL_IMAGE_TOOL_UNVERIFIED",
+        "IMAGE_GENERATION_UNVERIFIED",
+        "SESSION_ISOLATION_UNVERIFIED",
+        "EIGHT_SINGLE_IMAGE_RUNS_NOT_AVAILABLE",
+        "ZERO_INCREMENTAL_COST_UNVERIFIED",
+        "GENERATION_SETTINGS_UNVERIFIED",
+        "MODEL_EVIDENCE_MISSING_OR_INVALID",
+        "QUOTA_EVIDENCE_MISSING_OR_INVALID",
+        "COST_EVIDENCE_MISSING_OR_INVALID",
+        "SESSION_EVIDENCE_MISSING_OR_INVALID"
+      ],
+      "runtime_compatibility_tested": false
+    }
+  ]
+}
+
+
+EXIT=0
+
+$ uvx --python 3.12 --from /tmp/wuming-d8-audit/agentskills-agentskills-83021e2/skills-ref skills-ref validate skills/wuming-image-design
+Valid skill: skills/wuming-image-design
+
+
+EXIT=0
+
+$ git diff --check
+
+
+EXIT=0
+
+Relocated 26-file Image Design candidate; metadata exposure only, not Agent trigger evidence.
+$ uvx --python 3.12 --from /tmp/wuming-d8-audit/agentskills-agentskills-83021e2/skills-ref skills-ref validate /tmp/wuming-d8-audit/image-candidate/wuming-image-design
+Valid skill: /tmp/wuming-d8-audit/image-candidate/wuming-image-design
+
+EXIT=0
+$ uvx --python 3.12 --from /tmp/wuming-d8-audit/agentskills-agentskills-83021e2/skills-ref skills-ref to-prompt /tmp/wuming-d8-audit/image-candidate/wuming-image-design
+<available_skills>
+<skill>
+<name>
+wuming-image-design
+</name>
+<description>
+Create and improve landscapes, portraits, avatars, original anime characters, animal images, architecture, product and food photography, creative art, 3D illustrations, posters and targeted image edits. Use for image generation, image prompts and visual critique; adapt to actual available tools.
+</description>
+<location>
+/private/tmp/wuming-d8-audit/image-candidate/wuming-image-design/SKILL.md
+</location>
+</skill>
+</available_skills>
+
+EXIT=0
+
+Earlier failed tool bootstrap (recorded from this run):
+$ uvx --python 3.12 --from skills-ref==0.1.0 skills-ref validate skills/wuming-image-design
+An executable named skills-ref is not provided by package skills-ref. Available: agentskills.
+EXIT=1
+Alternative suggested executable was NOT executed; used pinned official source instead.

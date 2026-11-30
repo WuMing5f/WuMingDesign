@@ -1,0 +1,27 @@
+{
+  "classification": "SYNTHETIC_SOFTWARE_REPRODUCTION_NOT_MODEL_EVIDENCE",
+  "command": "node /tmp/wuming-v2-repro.mjs",
+  "source_commit": "2a63a79c8c45e54422a4e288add730fdf49bfd34",
+  "actual_images": 0,
+  "legacy_output": {
+    "planned": 2,
+    "not_run": 0,
+    "success": 2,
+    "failed": 0,
+    "unsupported": 0,
+    "paired_preferences": {
+      "A": 0,
+      "B": 1,
+      "tie": 0,
+      "unreviewed_or_ineligible": 0
+    },
+    "by_model": {
+      "m": {
+        "A": 0,
+        "B": 1,
+        "tie": 0,
+        "unreviewed_or_ineligible": 0
+      }
+    }
+  }
+}

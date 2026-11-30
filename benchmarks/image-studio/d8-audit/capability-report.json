@@ -1,0 +1,62 @@
+{
+  "budget_cny": 0,
+  "provider_calls": 0,
+  "mode": "image-generation-access-preflight",
+  "adapters": [
+    {
+      "id": "builtin-image-tool",
+      "adapter": "manual-subscription",
+      "status": "BLOCKED",
+      "blockers": [
+        "EXACT_MODEL_VERSION_UNVERIFIED",
+        "SESSION_ISOLATION_UNVERIFIED",
+        "EIGHT_SINGLE_IMAGE_RUNS_NOT_AVAILABLE",
+        "ZERO_INCREMENTAL_COST_UNVERIFIED",
+        "GENERATION_SETTINGS_UNVERIFIED",
+        "MODEL_EVIDENCE_MISSING_OR_INVALID",
+        "QUOTA_EVIDENCE_MISSING_OR_INVALID",
+        "COST_EVIDENCE_MISSING_OR_INVALID",
+        "SESSION_EVIDENCE_MISSING_OR_INVALID"
+      ],
+      "runtime_compatibility_tested": false
+    },
+    {
+      "id": "chatgpt-gemini-browser",
+      "adapter": "manual-subscription",
+      "status": "BLOCKED",
+      "blockers": [
+        "EXACT_MODEL_VERSION_UNVERIFIED",
+        "ACTUAL_IMAGE_TOOL_UNVERIFIED",
+        "IMAGE_GENERATION_UNVERIFIED",
+        "SESSION_ISOLATION_UNVERIFIED",
+        "EIGHT_SINGLE_IMAGE_RUNS_NOT_AVAILABLE",
+        "ZERO_INCREMENTAL_COST_UNVERIFIED",
+        "GENERATION_SETTINGS_UNVERIFIED",
+        "MODEL_EVIDENCE_MISSING_OR_INVALID",
+        "QUOTA_EVIDENCE_MISSING_OR_INVALID",
+        "COST_EVIDENCE_MISSING_OR_INVALID",
+        "SESSION_EVIDENCE_MISSING_OR_INVALID"
+      ],
+      "runtime_compatibility_tested": false
+    },
+    {
+      "id": "local-image-backend",
+      "adapter": "manual-subscription",
+      "status": "BLOCKED",
+      "blockers": [
+        "EXACT_MODEL_VERSION_UNVERIFIED",
+        "ACTUAL_IMAGE_TOOL_UNVERIFIED",
+        "IMAGE_GENERATION_UNVERIFIED",
+        "SESSION_ISOLATION_UNVERIFIED",
+        "EIGHT_SINGLE_IMAGE_RUNS_NOT_AVAILABLE",
+        "ZERO_INCREMENTAL_COST_UNVERIFIED",
+        "GENERATION_SETTINGS_UNVERIFIED",
+        "MODEL_EVIDENCE_MISSING_OR_INVALID",
+        "QUOTA_EVIDENCE_MISSING_OR_INVALID",
+        "COST_EVIDENCE_MISSING_OR_INVALID",
+        "SESSION_EVIDENCE_MISSING_OR_INVALID"
+      ],
+      "runtime_compatibility_tested": false
+    }
+  ]
+}
