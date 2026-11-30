@@ -3,6 +3,7 @@ import copy
 import importlib.util
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -129,7 +130,7 @@ class CandidateTests(unittest.TestCase):
             a, b = temp / 'a.zip', temp / 'b.zip'
             first, second = PACK.package(SKILL, a), PACK.package(SKILL, b)
             self.assertEqual(first['sha256'], second['sha256'])
-            self.assertEqual(len(first['files']), 32)
+            self.assertEqual(len(first['files']), 33)
             with zipfile.ZipFile(a) as z: z.extractall(temp / 'installed')
             target = temp / 'installed/wuming-image-design'
             r = subprocess.run([sys.executable, str(target / 'scripts/visual_plan.py'), str(target / 'examples/visual-plan.json')], cwd=temp, capture_output=True, text=True)
@@ -144,6 +145,34 @@ class CandidateTests(unittest.TestCase):
             shutil.copytree(SKILL, clone, ignore=shutil.ignore_patterns('._*', '__pycache__'))
             with (clone / 'SKILL.md').open('a') as f: f.write('\n[missing](../private-file.md)\n')
             with self.assertRaises(ValueError): PACK.package(clone, temp / 'candidate.zip')
+
+    def test_portable_chat_document_has_real_knowledge_and_resolved_links(self):
+        with tempfile.TemporaryDirectory() as temp:
+            a, b = Path(temp) / 'a.md', Path(temp) / 'b.md'
+            first = PACK.portable_text(SKILL, a)
+            self.assertEqual(first['sha256'], PACK.portable_text(SKILL, b)['sha256'])
+            text = a.read_text()
+            anchors = set(re.findall(r'<a id="([^"]+)"', text))
+            for link in re.findall(r'\]\(([^)\s]+)\)', text):
+                if link.startswith('#'):
+                    self.assertIn(link[1:], anchors)
+                else:
+                    self.assertRegex(link, r'^[a-z]+:|^//')
+            subjects = {row['path'] for row in first['source_files'] if row['path'].startswith('references/subjects/')}
+            self.assertEqual(len(subjects), 9)
+            self.assertIn('CHAT_DOCUMENT_NOT_NATIVE_SKILL_INSTALL', first['mode'])
+            self.assertEqual(first['provider_calls'], 0)
+            self.assertIn((SKILL/'references/subjects/product.md').read_text().strip(), text)
+            with self.assertRaises(FileExistsError): PACK.portable_text(SKILL, a)
+
+    def test_portable_document_rejects_a_dependency_not_included_in_text(self):
+        with tempfile.TemporaryDirectory() as temp:
+            temp = Path(temp)
+            clone = temp / 'wuming-image-design'
+            shutil.copytree(SKILL, clone, ignore=shutil.ignore_patterns('._*', '__pycache__'))
+            with (clone / 'SKILL.md').open('a') as f: f.write('\n[private](../private.md)\n')
+            with self.assertRaises(ValueError): PACK.portable_text(clone, temp/'chat.md')
+            self.assertFalse((temp/'chat.md').exists())
 
 
 if __name__ == '__main__':

@@ -44,6 +44,8 @@
 
 ## 4. 实际安装、检查与证据
 
+本节保留首轮候选快照与当时的检查结果。后续面向其他工具的自用试用包见第 7 节；旧 ZIP 不覆盖。
+
 最终包：[ZIP](../packages/experimental/wuming-image-design-0.3.0-experimental.zip)，[逐文件清单](../packages/experimental/wuming-image-design-0.3.0-experimental.manifest.json)。32 文件，SHA-256：
 
 候选代码/打包提交：`0d639238b6704a68f220cebc0f044d6b025ea35f`。下面的原始日志与行为记录归档于后续文档提交。
@@ -99,3 +101,23 @@ $wuming-image-design 只给提示词：一个白色耳机盒和两只耳机的�
 下一阶段只建议解除一个真实生图后端的版本/费用/会话阻塞，跑四类冻结基线，识别具体失败后再修改候选。竞品质量和 65% 偏好目标要靠数据检验，不增加长期架构来替代。
 
 回退：正式 v0.2 不受本轮影响；停止加载或移走本轮项目内 `wuming-image-design` 安装目录即可停用候选。本轮草稿分支未合并，删除/重做前先保留实验档案。公开发布、许可证、上架、收费与合并仍需所有者批准。本轮没有正式发布或外发用户数据。
+
+## 7. 面向其他 AI 工具的自用试用包
+
+所有者明确要求“先做一个 Skill，让其他 AI 工具试试”，本次据此补齐试用交付，仍在同一 D8 实验分支，不晋升正式版。此增量 Base `d5d7a72ed29485891e71d0b7c168d25cc515b71d`，PR 总体 Base 保持 `7f479fea173ac68a284c35feff8a96fc5211a312`。
+
+- [完整 Skill ZIP](../packages/trial/wuming-image-design-0.3.0-experimental-trial.zip)：33 文件，含新增中文安装教程、完整知识、双语 Prompt、可选脚本和试用题。
+- [单文件知识版](../packages/trial/WUMING-Image-Design-0.3.0-trial.md)：合并入口、全部 Markdown 专业知识与数据示例，共 26 个源文件。所有相对知识链接转换为文内链接；不包含可执行脚本，不等同于原生 Skill 安装。普通聊天工具需要实际能读附件或长文本。
+- [中文安装与首次试用](../experimental/wuming-image-design/INSTALL.zh-CN.md)：按官方文档说明 WorkBuddy 上传入口、Claude Code / Cursor 目录与调用方式；这些平台未实际运行本包，文档入口不是兼容性实测。其余工具使用自己的安装机制。
+
+打包实际命令：
+
+```sh
+python3 scripts/package-image-experiment.py packages/trial/wuming-image-design-0.3.0-experimental-trial.zip --portable-text packages/trial/WUMING-Image-Design-0.3.0-trial.md
+```
+
+ZIP SHA-256 `1b401ed67b20350087f9b0755ccb2fb92e53a15dd006f08798be8f3a212eadce`；单文件 SHA-256 `95f6095159214ec82fe3ea513dec4660ede2e6355d6e293c7bd2707a1f502817`。文件哈希与来源见 [试用清单](../packages/trial/wuming-image-design-0.3.0-experimental-trial.manifest.json)。旧项目内安装已先核对未被改动、备份后再更新，33 文件与源码/试用 ZIP 逐字节匹配。
+
+新增两项必要打包测试：单文件保留九类主体知识且内部链接可解析；缺失/外部知识依赖拒绝输出。现有 14 项候选检查保持通过，当前共 16 项候选 + 19 项证据回归通过；两种 Skill 规范检查、原 v0.2 包核对与已安装脚本运行均通过。实际命令输出见 [trial-checks.log](../benchmarks/image-studio/v03-engineering/trial-checks.log)，最终包/源码/安装比对见 [trial-install.json](../benchmarks/image-studio/v03-engineering/trial-install.json)。本增量未更改艺术指导正文、主体知识或生图执行规则；此前五案为原检查记录，本轮未冒充在其他 AI 中重新测试。
+
+实际修改：候选 README、示例、安装教程；打包工具、软件测试；试用产物和验证记录；本报告及管理状态。冻结 v0.2、其他七个 Skill、原候选 ZIP 与历史日志不变。新增费用人民币 0 元；新生成图片 0，正式视觉对照仍为 0。用户接下来在其他工具试用后，按教程提供真实输入与结果；优先修复实际出现的问题。停用/回退沿用第 6 节的方法，旧安装备份保留于本地私有目录。

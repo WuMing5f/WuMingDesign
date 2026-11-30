@@ -1,5 +1,7 @@
 # D8 — Image Design only, zero incremental budget
 
+Owner private-trial package: 33-file standalone ZIP plus merged chat knowledge document, Chinese installation steps and four core image briefs. 16 candidate software checks + 19 existing regressions pass; installed bytes match the new trial artifact. Other AI hosts have documented entry points only, not tested compatibility. See [trial delivery, section 7](../docs/V03_IMPLEMENTATION.md). Image outputs and new spending remain zero.
+
 2026-12-01 engineering continuation: [v0.3 experimental implementation](../docs/V03_IMPLEMENTATION.md), independent installable candidate with 14 new software checks and five explicit loaded-skill behavior cases. Canonical v0.2 and the seven other skills remain frozen. Native automatic discovery, real image output and visual uplift are not established. New images this round: **0**; new spending: **CNY 0**. Await round acceptance before the next phase.
 
 Previous engineering round: [audit and remediation](../docs/D8_IMAGE_AUDIT.md), [actual commands/evidence/blockers](../benchmarks/image-studio/d8-audit/REPORT.md). Protocol v3 adds file/hash, original PNG, prompt, cost/session/version evidence and independent-review checks. Image-only CLI packaging and official pinned-source validation were executed. Product v0.2 and its 26-file candidate remain unchanged. New generated images: **0**; verified visual comparisons remain **0**. No uplift or real host trigger claim.

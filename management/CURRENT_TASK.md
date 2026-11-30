@@ -6,4 +6,6 @@ Round 1: see [engineering audit](../docs/D8_IMAGE_AUDIT.md) and [execution recor
 
 Round 2 authorized by the owner's v0.3 strategic brief: build a separate experimental Image Design candidate while keeping v0.2 frozen. The installed package, art-direction decisions, optional plan compiler, actual software/behavior checks and visual-test blockers are recorded in [V03_IMPLEMENTATION.md](../docs/V03_IMPLEMENTATION.md). No new image or visual uplift evidence. Branch: `d8/image-design-v03-candidate`, based on verified PR #9 head `7f479fea173ac68a284c35feff8a96fc5211a312`.
 
-PR #8 and #9 remain dependencies; neither is merged. Wait for project supervision acceptance of this round before advancing to another phase. Owner approval is still required before merge, licensing, public release or commercial distribution.
+Owner-authorized private trial continuation: package the candidate for the owner's other AI tools, add Chinese installation/first-use instructions and a self-contained chat document. This is a packaging continuation, not formal adoption or a new visual-test phase. Actual artifacts/checks are in section 7 of [V03_IMPLEMENTATION.md](../docs/V03_IMPLEMENTATION.md); draft PR #10 continues on the same branch.
+
+PR #8 and #9 remain dependencies; neither is merged. Wait for trial feedback and project supervision acceptance before advancing to another phase. Owner approval is still required before merge, licensing, public release or commercial distribution.

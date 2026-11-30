@@ -1,0 +1,107 @@
+$ python3 scripts/image-candidate.test.py
+test_capability_missing_does_not_block_text_only_use (__main__.CandidateTests) ... ok
+test_cli_stdin_and_blocked_exit_codes_from_another_working_directory (__main__.CandidateTests) ... ok
+test_critique_without_access_is_not_inspected (__main__.CandidateTests) ... ok
+test_invalid_types_and_numeric_limits (__main__.CandidateTests) ... ok
+test_missing_edit_target_blocks_instead_of_making_a_lookalike (__main__.CandidateTests) ... ok
+test_no_text_cannot_erase_requested_copy (__main__.CandidateTests) ... ok
+test_observed_tool_settings_are_typed_not_guessed (__main__.CandidateTests) ... ok
+test_package_refuses_an_external_reference_dependency (__main__.CandidateTests) ... ok
+test_portable_chat_document_has_real_knowledge_and_resolved_links (__main__.CandidateTests) ... ok
+test_portable_document_rejects_a_dependency_not_included_in_text (__main__.CandidateTests) ... ok
+test_prompt_only_preserves_brief_dimensions_and_no_execution_claim (__main__.CandidateTests) ... ok
+test_reference_edit_requires_observed_reference_capability (__main__.CandidateTests) ... ok
+test_standalone_zip_is_reproducible_and_relocatable (__main__.CandidateTests) ... ok
+test_unavailable_requested_identity_reference_cannot_be_silently_dropped (__main__.CandidateTests) ... ok
+test_unknown_setting_rejected (__main__.CandidateTests) ... ok
+test_user_count_and_budget_cannot_be_expanded (__main__.CandidateTests) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.211s
+
+OK
+
+EXIT=0
+
+$ node --test scripts/image-evidence.test.mjs
+✔ frozen A/B inputs and four-task default plan do not leak WUMING into A (1.387666ms)
+✔ valid synthetic-shaped records exercise admission, without becoming model evidence (3.426958ms)
+✔ nonexistent image cannot count as success (1.449459ms)
+✔ changed image hash is rejected (1.778375ms)
+✔ corrupt or truncated PNG bytes are rejected even with a matching file hash (1.921208ms)
+✔ actual dimensions and aspect are read from the original bytes (1.454791ms)
+✔ unverified and positive incremental costs are rejected (1.381625ms)
+✔ duplicate sessions cannot impersonate independent calls (1.253042ms)
+✔ actual model must match the planned version (1.124291ms)
+✔ submitted prompt must match its frozen arm (1.165084ms)
+✔ blank reviewer and undeclared blinding cannot produce preference totals (1.502792ms)
+✔ quality failures are retained instead of selecting only good generations (1.678167ms)
+✔ object key order does not create a false settings mismatch (1.536916ms)
+✔ legacy plans, changed plans, missing rows and foreign review pairs fail closed (1.909666ms)
+✔ exploratory and synthetic records cannot enter formal counts (1.615917ms)
+✔ paths outside the evidence directory and escaping symlinks are rejected (1.454459ms)
+✔ empty actual settings do not pass evidence admission (0.88925ms)
+✔ unknown manual access is blocked without making inference calls (0.847167ms)
+✔ image-only validation, pack, plan and summary run as actual CLI commands (202.750541ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 279.191625
+
+EXIT=0
+
+$ python3 scripts/check-image-package.py
+{
+  "status": "PASS",
+  "skill": "wuming-image-design",
+  "files": 26,
+  "relative_links": 25,
+  "archive_sha256": "4f8ab41df432217f6fe6009fa018a9b8a4a0baa411e06dd6f848f5d1a8f2f288",
+  "source_bytes_identical": true,
+  "relocated_install_files_verified": true,
+  "host_trigger_tested": false
+}
+
+EXIT=0
+
+$ python3 <SKILL_CREATOR>/scripts/quick_validate.py experimental/wuming-image-design
+Skill is valid!
+
+EXIT=0
+
+$ uvx --python 3.12 --from /tmp/wuming-d8-audit/agentskills-agentskills-83021e2/skills-ref skills-ref validate experimental/wuming-image-design
+Valid skill: experimental/wuming-image-design
+
+EXIT=0
+
+$ python3 <PROJECT_SKILL>/scripts/visual_plan.py <PROJECT_SKILL>/examples/visual-plan.json
+{
+  "status": "PROMPT_READY",
+  "mode": "prompt-only",
+  "prompt": "原始需求: 生成虚构无品牌白色无线耳机盒与两只耳机的商品摄影，不要文字。\n主体: 一个无品牌白色无线耳机盒与两只耳机，概念商品\n艺术风格: 克制的商业静物视觉\n表现技法: 真实摄影感\n使用场景: 商品主视觉\n构图: 盒与两只耳机各自轮廓清楚，形成紧凑但不遮挡的组合\n光影与材质: 柔和侧上方主光、浅灰背景和轻微接触阴影，让白色外壳与背景分开\n必须包含: 一盒两只耳机; 虚构无品牌商品; 白色主体\n避免: 额外耳机; 虚构标志与性能宣传; 悬浮感\n不添加文字。\n画面宽高比意图: 1:1\n输出图片数量: 1",
+  "supported_parameters": {},
+  "blockers": [],
+  "checks": [
+    "可数出一个盒与两只耳机，轮廓没有互相吞并",
+    "白色边缘可辨，阴影方向一致且主体落在台面"
+  ],
+  "repair_options": [
+    {
+      "when": "可数出一个盒与两只耳机，轮廓没有互相吞并",
+      "change": "只调整遮挡部件之间的间距，保留颜色与数量"
+    },
+    {
+      "when": "白色边缘可辨，阴影方向一致且主体落在台面",
+      "change": "只降低背景明度并修正接触阴影，不增加品牌或配件"
+    }
+  ],
+  "remaining_correction_allowance": 0,
+  "provider_calls": 0,
+  "image_quality_verified": false
+}
+
+EXIT=0
