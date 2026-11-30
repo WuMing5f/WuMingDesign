@@ -1,0 +1,138 @@
+{
+  "status": "PRIVATE_EXPERIMENTAL_NOT_RELEASED",
+  "version": "0.3.0-experimental",
+  "archive": "wuming-image-design-0.3.0-experimental.zip",
+  "sha256": "32cf2ea061fe86c6bd755314f2e7ead55e447c579aafe6a74e51537163ab8991",
+  "files": [
+    {
+      "path": "wuming-image-design/PROMPT.en.md",
+      "sha256": "1c9a9e09d52dda87d4a24f2a8eceb761df908daf2b24e8879ab5cb93d9cfae6c"
+    },
+    {
+      "path": "wuming-image-design/PROMPT.zh-CN.md",
+      "sha256": "a022faebeb4cecf20bcf57cd6192311becb33f6ac9c790c63e2e822db4191163"
+    },
+    {
+      "path": "wuming-image-design/README.md",
+      "sha256": "eeb1a90a3b912f464019c31d27c413250f8879712ceeab212a32050d7bdfaa3d"
+    },
+    {
+      "path": "wuming-image-design/SKILL.md",
+      "sha256": "d27bd1c7857ffbdc0b2aa199f75f99a45d7de5090fa6f1b8e01e69a2f1d50702"
+    },
+    {
+      "path": "wuming-image-design/agents/openai.yaml",
+      "sha256": "5ddeec9bcacf9c7d3577b9be7dc846df01301bbeddfb20fe70768463ed64bef9"
+    },
+    {
+      "path": "wuming-image-design/examples/BRIEFS.md",
+      "sha256": "c5405f5e7cc8388ed4ec00f75d0233d1c5c487d5e75b913fa0131b0d83c2b9c5"
+    },
+    {
+      "path": "wuming-image-design/examples/visual-plan.json",
+      "sha256": "8f6d977195b14a880344c845884928b52ea522dcf0fb9b86415ecd0a44f9b762"
+    },
+    {
+      "path": "wuming-image-design/references/ART_DIRECTION.md",
+      "sha256": "612d5ee0c50344d6e9273f12d893ecc1f2e4bf2a958f841df8e6b83ff6a37043"
+    },
+    {
+      "path": "wuming-image-design/references/ART_DIRECTOR.md",
+      "sha256": "3423dd0ec264d3d1467f318e7112fb45a5bb23eece5a617d4f0c66ab8c32d35f"
+    },
+    {
+      "path": "wuming-image-design/references/CRITIQUE.md",
+      "sha256": "29c34862de8aae41be81e00135e2221efa2b98d7375628c431d84f8ac3df02ba"
+    },
+    {
+      "path": "wuming-image-design/references/SCENARIOS.md",
+      "sha256": "ada6e698f51edd306cbb8606bfc2e26a2b010dace58938eabb4682bb88e98bd4"
+    },
+    {
+      "path": "wuming-image-design/references/STYLE_GUIDE.md",
+      "sha256": "fff77b1c94841542eced36b5382f376f2dd53162e60807fa7159575d7e9930ee"
+    },
+    {
+      "path": "wuming-image-design/references/TOOL_ADAPTATION.md",
+      "sha256": "c4cb185d4be9ed2bb49b742bd8dcc4e8fcf0e7d5bda4d947c35e9448724baa2b"
+    },
+    {
+      "path": "wuming-image-design/references/VISUAL_PLAN.md",
+      "sha256": "6aafa27594051c7649873c463d4b531edf7ed77fcaff0f6b580b05431d64beca"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W01.md",
+      "sha256": "37713d173ef3b698f198f362942cfcf1ae301d6d5f7aec498727443f90a21f2d"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W02.md",
+      "sha256": "0a79dfaf1cd87531dbdb64b45781da4f8b25e3f06ed2947c0ff060dd153c38e4"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W03.md",
+      "sha256": "7fb8c51107cdb2dcc46dbc1e450e49dcec809fcb332d029b7af01ed89ca92a2f"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W04.md",
+      "sha256": "cdfaabc8ffdcc713f2994a422b766fa7f549f990b6d59732112d28eb7bf82793"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W05.md",
+      "sha256": "7c56df0ef20f3c7b856bb19f4e533447b511b5026e079b87666e5acdcd6ad4aa"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W06.md",
+      "sha256": "e38dc4f890e92ac5449c50cca8bb5d756807b19164e23d129f7c243750dbbea3"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W07.md",
+      "sha256": "cd7f8db649a42debdfa3f2a87bba2f861bffc68190772e5bbdd1df6805df5b14"
+    },
+    {
+      "path": "wuming-image-design/references/styles/W08.md",
+      "sha256": "52d91f170b16eb1a3829f73d467451555f69b62c3c2194580e8faab324438e35"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/animal.md",
+      "sha256": "04df7589a4848c1186f71399060d48c1be5ec0453ee7f42cde8262b777b7ffe5"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/architecture.md",
+      "sha256": "65eaa331344507d3d37f4e46883bbe540f78b90243c915a6cf2edf00c9e979e7"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/character.md",
+      "sha256": "b9b447ddaac15c5ee1581749cfa08dc5c3bffe2f73e9243a2185c4c32c2959e2"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/creative.md",
+      "sha256": "80553d678f9ede91afec068a10128ad7b920798205e378e46e9ce9d16c15c261"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/editing.md",
+      "sha256": "badcc9a6e9abbf177d86280152b2d8cc44f934d77c4d807538c4ecdee1b05b21"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/food.md",
+      "sha256": "0e30bfef5e146012b01f2401ee6d7d7853715f99e0bbaaa04d1f1da244413acc"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/landscape.md",
+      "sha256": "a143b07d78ce82697cf501588eb331bbd047fa2c74b1c855d103aa1eb5d16b88"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/portrait.md",
+      "sha256": "303dab1499fa352c35c31ff7eb5294ff5c14ba5b3ec5bb5b66ced4f4461faa0b"
+    },
+    {
+      "path": "wuming-image-design/references/subjects/product.md",
+      "sha256": "0b40e56fbc75e2f1c55f61fa7f480fdabe31f2acd3f83bba295e823076d8ab13"
+    },
+    {
+      "path": "wuming-image-design/scripts/visual_plan.py",
+      "sha256": "1f3d5af64110227fdb18f8a1b5267a37cc294061561fd9f6e79ec3f3da3b61d3"
+    }
+  ],
+  "provider_calls": 0,
+  "image_quality_verified": false
+}
