@@ -40,18 +40,19 @@ function buildPlan(briefs,prompt,models,repeats,ids,random){
       const pair_id="P"+String(pairs.length+1).padStart(4,"0");
       const pair={pair_id,brief_id:id,brief:b.brief,checks:b.checks,aspect:b.aspect,model_id:model.id,repeat:i};
       pairs.push(pair);
-      const common=b.brief+"\n输出宽高比："+b.aspect+"。只生成一张，不进行追加迭代。";
+      const common=b.brief+"\n输出宽高比："+b.aspect+"。只生成一张符合本任务的独立图片，不进行追加迭代；不要生成评测报告、对照展板、评分或任务要求之外的文字。";
       for(const arm of ["A","B"])runs.push({pair_id,brief_id:id,model_id:model.id,model:model.model,host:model.host,repeat:i,arm,aspect:b.aspect,input:arm==="A"?common:prompt.trim()+"\n"+common});
     }
   }
   const randomized=shuffle(runs).map((r,i)=>({...r,blind_id:"V"+String(i+1).padStart(5,"0")}));
   const review=pairs.map(p=>{const [left,right]=shuffle(randomized.filter(r=>r.pair_id===p.pair_id));return {pair_id:p.pair_id,brief:p.brief,checks:p.checks,aspect:p.aspect,left_id:left.blind_id,right_id:right.blind_id,preference:null,notes:""}});
-  const resultRows=randomized.map(r=>({blind_id:r.blind_id,status:"NOT_RUN",actual_model_version:null,actual_tool:null,actual_aspect:null,actual_attempts:null,settings:null,output_path:null,latency_ms:null,cost:null,critical_defects:[],limitations:[]}));
-  return {privatePlan:{protocol:"image-prompt-single-pass-v1",models,repeats,brief_ids:ids,runs:randomized},review:{reviewer_id:null,pairs:review},results:resultRows};
+  const resultRows=randomized.map(r=>({blind_id:r.blind_id,status:"NOT_RUN",actual_model_version:null,actual_tool:null,actual_aspect:null,actual_attempts:null,output_kind:null,isolated_session:null,brief_pass:null,settings:null,output_path:null,latency_ms:null,cost:null,critical_defects:[],limitations:[]}));
+  return {privatePlan:{protocol:"image-prompt-single-pass-v2",models,repeats,brief_ids:ids,runs:randomized},review:{reviewer_id:null,pairs:review},results:resultRows};
 }
 function summarize(plan,results,review){
+  if(plan.protocol!=="image-prompt-single-pass-v2")throw Error("Regenerate the plan with protocol v2; do not silently migrate old evidence");
   const runs=plan.runs,known=new Set(runs.map(r=>r.blind_id)),res=new Map(),rev=new Map();
-  for(const r of results){if(!known.has(r.blind_id)||res.has(r.blind_id)||!["NOT_RUN","SUCCESS","FAILED","UNSUPPORTED"].includes(r.status))throw Error("Invalid result row");if(r.status==="SUCCESS"&&(!r.output_path||!r.actual_model_version||!r.actual_tool||r.actual_attempts!==1||r.actual_aspect!==runs.find(x=>x.blind_id===r.blind_id).aspect))throw Error("Success requires output, exact model/tool, one attempt and requested aspect");res.set(r.blind_id,r)}
+  for(const r of results){if(!known.has(r.blind_id)||res.has(r.blind_id)||!["NOT_RUN","SUCCESS","FAILED","UNSUPPORTED"].includes(r.status))throw Error("Invalid result row");if(r.status==="SUCCESS"&&(!r.output_path||!r.actual_model_version||!r.actual_tool||r.actual_attempts!==1||r.actual_aspect!==runs.find(x=>x.blind_id===r.blind_id).aspect||r.output_kind!=="single_image"||r.isolated_session!==true||r.brief_pass!==true||!Array.isArray(r.critical_defects)||r.critical_defects.length!==0||r.settings==null))throw Error("Success requires a verified single image, isolated session, brief pass, no critical defects, known settings, exact model/tool, one attempt and requested aspect");res.set(r.blind_id,r)}
   for(const v of review.pairs){if(rev.has(v.pair_id)||![null,"left","right","tie"].includes(v.preference))throw Error("Invalid review row");rev.set(v.pair_id,v)}
   const out={planned:runs.length,not_run:0,success:0,failed:0,unsupported:0,paired_preferences:{A:0,B:0,tie:0,unreviewed_or_ineligible:0},by_model:{}};
   for(const r of runs){const s=res.get(r.blind_id)?.status||"NOT_RUN";out[s.toLowerCase()]++}

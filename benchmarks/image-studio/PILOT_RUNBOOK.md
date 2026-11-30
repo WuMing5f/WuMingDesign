@@ -2,6 +2,9 @@
 
 No API access or spending required by this tool. Use existing authorized AI accounts and respect their usage limits. Record exact model/version, host and actual generator tool. No automated cross-provider calls are made.
 
+## Protocol v2 (D8)
+Regenerate all unexecuted v1 plans. Both arms include the same single-image delivery constraint: no evaluation reports, comparative boards, scores, or unrelated text. Use fresh independent sessions; do not include prior outputs, reports, labels, or project history. A verified SUCCESS now requires `output_kind: single_image`, `isolated_session: true`, `brief_pass: true`, an empty `critical_defects` array, known settings, exact model/tool, aspect and one attempt. Human operators must verify these fields against actual outputs, not infer them from filenames. Wrong deliverables are FAILED; useful but non-isolated samples belong in a separate exploratory log, never the paired preference totals. Preserve failed attempts without rerolling.
+
 ## Setup
 Copy models.example.json to a new local models.json; replace both placeholders with actual model and host names. Run from repo root:
 
@@ -26,4 +29,4 @@ node scripts/wuming.mjs summary ./pilot-smoke/private-plan.json ./pilot-smoke/re
 
 Summary counts all run statuses and eligible paired preferences, grouped by model. It excludes unmatched actual versions/tools/settings or incomplete pairs from preference totals but not from failure/missing counts. Run for each rater separately; no statistical inference or proof of generalization. For formal release use repeated trials, independent review, matched settings and separate skill-installation experiments. This tests Prompt uplift only, not automatic Skill invocation.
 
-Status: no real model runs completed yet.
+Status: no eligible matched model runs completed yet. D8 exploratory evidence and limitations are recorded in [D8 report](D8_ZERO_BUDGET_REPORT.md).
