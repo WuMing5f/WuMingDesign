@@ -1,0 +1,456 @@
+{
+  "status": "PRIVATE_UNRELEASED",
+  "source_commit": "fb7498d6fff2200db3856347ffe4a57057468879",
+  "format": "ZIP stored, UTF-8 filenames",
+  "archives": [
+    {
+      "file": "wuming-design-core-0.1.0-alpha.zip",
+      "bytes": 3888,
+      "count": 2,
+      "git_blob": "d83d2e6f41522178565a8aefbcb154a8507a7cae",
+      "crc32": "a8bf2155",
+      "source_files": [
+        {
+          "path": "wuming-design-core/README.md",
+          "git_blob": "16a7e97906951ac9d85f2c516c821fa6dbfb723f"
+        },
+        {
+          "path": "wuming-design-core/SKILL.md",
+          "git_blob": "7b4a4c8d766dd429b4c047f61d6e9379bd3512da"
+        }
+      ]
+    },
+    {
+      "file": "wuming-design-master-0.1.0-alpha.zip",
+      "bytes": 8288,
+      "count": 3,
+      "git_blob": "f9e2096445ecb680d48649c99953900b8e18f678",
+      "crc32": "98e3327c",
+      "source_files": [
+        {
+          "path": "wuming-design-master/PROMPT.zh-CN.md",
+          "git_blob": "8ebfe54d738249a35f924d78e91b95c950817b02"
+        },
+        {
+          "path": "wuming-design-master/README.md",
+          "git_blob": "43460b691e25fee3eac507281fbdc01d11fbeb52"
+        },
+        {
+          "path": "wuming-design-master/SKILL.md",
+          "git_blob": "9f2970edecd6f261e0e04fdbf2f4999b7e964ef9"
+        }
+      ]
+    },
+    {
+      "file": "wuming-image-design-0.2.0-alpha.zip",
+      "bytes": 32462,
+      "count": 26,
+      "git_blob": "d42fa5974fe70c462f9a4646aa4864c36023d4d7",
+      "crc32": "f90d7369",
+      "source_files": [
+        {
+          "path": "wuming-image-design/PROMPT.en.md",
+          "git_blob": "22b4b1665b37fb8bf4522fa4b86dca28abf2d686"
+        },
+        {
+          "path": "wuming-image-design/PROMPT.zh-CN.md",
+          "git_blob": "d9e7dcd12439bb6ecf3f3c9f7abb7f55536308c2"
+        },
+        {
+          "path": "wuming-image-design/README.md",
+          "git_blob": "0f2a4240a1405e2bf4292ed2ea73959d03d90128"
+        },
+        {
+          "path": "wuming-image-design/SKILL.md",
+          "git_blob": "80ef2e0aa91167ba13ec18d44cd19d16107e33a7"
+        },
+        {
+          "path": "wuming-image-design/examples/BRIEFS.md",
+          "git_blob": "05be38a8ad7d1bfb09b4bf8252e8055b1abd748b"
+        },
+        {
+          "path": "wuming-image-design/references/ART_DIRECTION.md",
+          "git_blob": "5c5d5879e4cdc31b02d28d96d04511b493b7617a"
+        },
+        {
+          "path": "wuming-image-design/references/CRITIQUE.md",
+          "git_blob": "f2adfc32b6eb7e757881bca3cce6fcb2b297295e"
+        },
+        {
+          "path": "wuming-image-design/references/SCENARIOS.md",
+          "git_blob": "25b8b5ceaf0acd384f0908d1a7ef8c36b824830b"
+        },
+        {
+          "path": "wuming-image-design/references/STYLE_GUIDE.md",
+          "git_blob": "1e62dfbc1467e13035d0852b5b248a179cc57d16"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W01.md",
+          "git_blob": "ab270dc3ed5ea0a70211959c0b3d4d1864883837"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W02.md",
+          "git_blob": "def9abd46431cf36fcddc06f1dd74515b0367abb"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W03.md",
+          "git_blob": "4d1ef34d0c9cf9c3a5b96d777026afd75b17892c"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W04.md",
+          "git_blob": "950e5ca5c665e0400c4e7415cc3555ee750a4095"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W05.md",
+          "git_blob": "e3c64dacc6d5972ca5581adbfd0c78f0b9bd9da9"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W06.md",
+          "git_blob": "08782a07e91788c5bc1eace6d32fbccfad53f817"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W07.md",
+          "git_blob": "2c6c3edd302d1703cf43ad84fe09759bf121478c"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W08.md",
+          "git_blob": "7ea096cf797a967e5697bd796ef1c1c97d74dde4"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/animal.md",
+          "git_blob": "ecb0c059a7ac27f5161b688df0038beb4f487b06"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/architecture.md",
+          "git_blob": "ac2445c7eb0b222ac3faaf0fe5347a931e2603e4"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/character.md",
+          "git_blob": "ce2a8d20ce83114ee86b7b123046e16e2c36778a"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/creative.md",
+          "git_blob": "5c1e4a9fbf471af16adcc8a001a938509c5fa14b"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/editing.md",
+          "git_blob": "9a4da9eeef649ee34428f8d34cf5889e013797cc"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/food.md",
+          "git_blob": "880e60b04adb9c1b8edb60c95a776b0826ba3f2d"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/landscape.md",
+          "git_blob": "ae16d882bbb11edd45b9d4f267c4feb6633fce52"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/portrait.md",
+          "git_blob": "183b644cee9894d48846fc7db951da5d5df2b925"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/product.md",
+          "git_blob": "55eba37a4636958106df6346d806af7bb596b9ba"
+        }
+      ]
+    },
+    {
+      "file": "wuming-infographic-0.1.0-alpha.zip",
+      "bytes": 6716,
+      "count": 3,
+      "git_blob": "ed1a16b6ea96801f9337da0b101c1b57bac4b99b",
+      "crc32": "09937236",
+      "source_files": [
+        {
+          "path": "wuming-infographic/PROMPT.zh-CN.md",
+          "git_blob": "b09fcaaa615a1487efbfceed437593b6190f9487"
+        },
+        {
+          "path": "wuming-infographic/README.md",
+          "git_blob": "44ab76da79e3bf84ad16e695df7d2c5fed902d16"
+        },
+        {
+          "path": "wuming-infographic/SKILL.md",
+          "git_blob": "40d613697b5fca171ea602cbbfd566daf2e088d6"
+        }
+      ]
+    },
+    {
+      "file": "wuming-poster-design-0.1.0-alpha.zip",
+      "bytes": 6783,
+      "count": 3,
+      "git_blob": "9e9d2db75f5ef32d1b69b7b86dc2b26c19e4dc82",
+      "crc32": "e7eb9b09",
+      "source_files": [
+        {
+          "path": "wuming-poster-design/PROMPT.zh-CN.md",
+          "git_blob": "fe023bd1d62423166981d0b50f3ad0dd31ccf79a"
+        },
+        {
+          "path": "wuming-poster-design/README.md",
+          "git_blob": "56f19b5b6e278be9b5ae6074601b40fa1c0a8c12"
+        },
+        {
+          "path": "wuming-poster-design/SKILL.md",
+          "git_blob": "1a82f82d0ba1400a9d1664c7ec49b872289f1f31"
+        }
+      ]
+    },
+    {
+      "file": "wuming-slide-design-0.1.0-alpha.zip",
+      "bytes": 6736,
+      "count": 3,
+      "git_blob": "04b047f84da14e2305b3f28a8917781214e424df",
+      "crc32": "f7e32c56",
+      "source_files": [
+        {
+          "path": "wuming-slide-design/PROMPT.zh-CN.md",
+          "git_blob": "6f64da5b865084db7ede91a604daed0062b720a7"
+        },
+        {
+          "path": "wuming-slide-design/README.md",
+          "git_blob": "50651dffc614244ff6e75cb3edc1ffc475cd45d8"
+        },
+        {
+          "path": "wuming-slide-design/SKILL.md",
+          "git_blob": "73c544bbf8a5f7f72379ca9e1f981dea50f8857d"
+        }
+      ]
+    },
+    {
+      "file": "wuming-social-design-0.1.0-alpha.zip",
+      "bytes": 6924,
+      "count": 3,
+      "git_blob": "d4133ec6f859371424ef092b0eff5c7fd3dcc206",
+      "crc32": "bd7835cf",
+      "source_files": [
+        {
+          "path": "wuming-social-design/PROMPT.zh-CN.md",
+          "git_blob": "80f9b89cd96aafa9197137c34d8849293f9f38a1"
+        },
+        {
+          "path": "wuming-social-design/README.md",
+          "git_blob": "2ad8a09b4be91bf37883d1b69752c1d94edee772"
+        },
+        {
+          "path": "wuming-social-design/SKILL.md",
+          "git_blob": "e75ba10a807f4cc48f69060c1be452f1e9d89bfe"
+        }
+      ]
+    },
+    {
+      "file": "wuming-web-design-0.1.0-alpha.zip",
+      "bytes": 7202,
+      "count": 3,
+      "git_blob": "ee21af0d0fb2b98213cb8ec550ac28eaf50c06d6",
+      "crc32": "b9ac6524",
+      "source_files": [
+        {
+          "path": "wuming-web-design/PROMPT.zh-CN.md",
+          "git_blob": "519dc84dd631b603c4b62699ee491177bbd45430"
+        },
+        {
+          "path": "wuming-web-design/README.md",
+          "git_blob": "69b7188c25907beae804f5ed67a55276c049ea9f"
+        },
+        {
+          "path": "wuming-web-design/SKILL.md",
+          "git_blob": "a03aeea7bfae05d2f3c70774cbfd85338798df75"
+        }
+      ]
+    },
+    {
+      "file": "wuming-design-collection-alpha.zip",
+      "bytes": 78845,
+      "count": 46,
+      "git_blob": "788974285fb24e67ea95b0c7e5804d0f741f592c",
+      "crc32": "1e33853c",
+      "source_files": [
+        {
+          "path": "wuming-design-core/README.md",
+          "git_blob": "16a7e97906951ac9d85f2c516c821fa6dbfb723f"
+        },
+        {
+          "path": "wuming-design-core/SKILL.md",
+          "git_blob": "7b4a4c8d766dd429b4c047f61d6e9379bd3512da"
+        },
+        {
+          "path": "wuming-design-master/PROMPT.zh-CN.md",
+          "git_blob": "8ebfe54d738249a35f924d78e91b95c950817b02"
+        },
+        {
+          "path": "wuming-design-master/README.md",
+          "git_blob": "43460b691e25fee3eac507281fbdc01d11fbeb52"
+        },
+        {
+          "path": "wuming-design-master/SKILL.md",
+          "git_blob": "9f2970edecd6f261e0e04fdbf2f4999b7e964ef9"
+        },
+        {
+          "path": "wuming-image-design/PROMPT.en.md",
+          "git_blob": "22b4b1665b37fb8bf4522fa4b86dca28abf2d686"
+        },
+        {
+          "path": "wuming-image-design/PROMPT.zh-CN.md",
+          "git_blob": "d9e7dcd12439bb6ecf3f3c9f7abb7f55536308c2"
+        },
+        {
+          "path": "wuming-image-design/README.md",
+          "git_blob": "0f2a4240a1405e2bf4292ed2ea73959d03d90128"
+        },
+        {
+          "path": "wuming-image-design/SKILL.md",
+          "git_blob": "80ef2e0aa91167ba13ec18d44cd19d16107e33a7"
+        },
+        {
+          "path": "wuming-image-design/examples/BRIEFS.md",
+          "git_blob": "05be38a8ad7d1bfb09b4bf8252e8055b1abd748b"
+        },
+        {
+          "path": "wuming-image-design/references/ART_DIRECTION.md",
+          "git_blob": "5c5d5879e4cdc31b02d28d96d04511b493b7617a"
+        },
+        {
+          "path": "wuming-image-design/references/CRITIQUE.md",
+          "git_blob": "f2adfc32b6eb7e757881bca3cce6fcb2b297295e"
+        },
+        {
+          "path": "wuming-image-design/references/SCENARIOS.md",
+          "git_blob": "25b8b5ceaf0acd384f0908d1a7ef8c36b824830b"
+        },
+        {
+          "path": "wuming-image-design/references/STYLE_GUIDE.md",
+          "git_blob": "1e62dfbc1467e13035d0852b5b248a179cc57d16"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W01.md",
+          "git_blob": "ab270dc3ed5ea0a70211959c0b3d4d1864883837"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W02.md",
+          "git_blob": "def9abd46431cf36fcddc06f1dd74515b0367abb"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W03.md",
+          "git_blob": "4d1ef34d0c9cf9c3a5b96d777026afd75b17892c"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W04.md",
+          "git_blob": "950e5ca5c665e0400c4e7415cc3555ee750a4095"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W05.md",
+          "git_blob": "e3c64dacc6d5972ca5581adbfd0c78f0b9bd9da9"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W06.md",
+          "git_blob": "08782a07e91788c5bc1eace6d32fbccfad53f817"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W07.md",
+          "git_blob": "2c6c3edd302d1703cf43ad84fe09759bf121478c"
+        },
+        {
+          "path": "wuming-image-design/references/styles/W08.md",
+          "git_blob": "7ea096cf797a967e5697bd796ef1c1c97d74dde4"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/animal.md",
+          "git_blob": "ecb0c059a7ac27f5161b688df0038beb4f487b06"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/architecture.md",
+          "git_blob": "ac2445c7eb0b222ac3faaf0fe5347a931e2603e4"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/character.md",
+          "git_blob": "ce2a8d20ce83114ee86b7b123046e16e2c36778a"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/creative.md",
+          "git_blob": "5c1e4a9fbf471af16adcc8a001a938509c5fa14b"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/editing.md",
+          "git_blob": "9a4da9eeef649ee34428f8d34cf5889e013797cc"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/food.md",
+          "git_blob": "880e60b04adb9c1b8edb60c95a776b0826ba3f2d"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/landscape.md",
+          "git_blob": "ae16d882bbb11edd45b9d4f267c4feb6633fce52"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/portrait.md",
+          "git_blob": "183b644cee9894d48846fc7db951da5d5df2b925"
+        },
+        {
+          "path": "wuming-image-design/references/subjects/product.md",
+          "git_blob": "55eba37a4636958106df6346d806af7bb596b9ba"
+        },
+        {
+          "path": "wuming-infographic/PROMPT.zh-CN.md",
+          "git_blob": "b09fcaaa615a1487efbfceed437593b6190f9487"
+        },
+        {
+          "path": "wuming-infographic/README.md",
+          "git_blob": "44ab76da79e3bf84ad16e695df7d2c5fed902d16"
+        },
+        {
+          "path": "wuming-infographic/SKILL.md",
+          "git_blob": "40d613697b5fca171ea602cbbfd566daf2e088d6"
+        },
+        {
+          "path": "wuming-poster-design/PROMPT.zh-CN.md",
+          "git_blob": "fe023bd1d62423166981d0b50f3ad0dd31ccf79a"
+        },
+        {
+          "path": "wuming-poster-design/README.md",
+          "git_blob": "56f19b5b6e278be9b5ae6074601b40fa1c0a8c12"
+        },
+        {
+          "path": "wuming-poster-design/SKILL.md",
+          "git_blob": "1a82f82d0ba1400a9d1664c7ec49b872289f1f31"
+        },
+        {
+          "path": "wuming-slide-design/PROMPT.zh-CN.md",
+          "git_blob": "6f64da5b865084db7ede91a604daed0062b720a7"
+        },
+        {
+          "path": "wuming-slide-design/README.md",
+          "git_blob": "50651dffc614244ff6e75cb3edc1ffc475cd45d8"
+        },
+        {
+          "path": "wuming-slide-design/SKILL.md",
+          "git_blob": "73c544bbf8a5f7f72379ca9e1f981dea50f8857d"
+        },
+        {
+          "path": "wuming-social-design/PROMPT.zh-CN.md",
+          "git_blob": "80f9b89cd96aafa9197137c34d8849293f9f38a1"
+        },
+        {
+          "path": "wuming-social-design/README.md",
+          "git_blob": "2ad8a09b4be91bf37883d1b69752c1d94edee772"
+        },
+        {
+          "path": "wuming-social-design/SKILL.md",
+          "git_blob": "e75ba10a807f4cc48f69060c1be452f1e9d89bfe"
+        },
+        {
+          "path": "wuming-web-design/PROMPT.zh-CN.md",
+          "git_blob": "519dc84dd631b603c4b62699ee491177bbd45430"
+        },
+        {
+          "path": "wuming-web-design/README.md",
+          "git_blob": "69b7188c25907beae804f5ed67a55276c049ea9f"
+        },
+        {
+          "path": "wuming-web-design/SKILL.md",
+          "git_blob": "a03aeea7bfae05d2f3c70774cbfd85338798df75"
+        }
+      ]
+    }
+  ]
+}
