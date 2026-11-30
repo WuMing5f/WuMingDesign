@@ -121,3 +121,13 @@ ZIP SHA-256 `1b401ed67b20350087f9b0755ccb2fb92e53a15dd006f08798be8f3a212eadce`�
 新增两项必要打包测试：单文件保留九类主体知识且内部链接可解析；缺失/外部知识依赖拒绝输出。现有 14 项候选检查保持通过，当前共 16 项候选 + 19 项证据回归通过；两种 Skill 规范检查、原 v0.2 包核对与已安装脚本运行均通过。实际命令输出见 [trial-checks.log](../benchmarks/image-studio/v03-engineering/trial-checks.log)，最终包/源码/安装比对见 [trial-install.json](../benchmarks/image-studio/v03-engineering/trial-install.json)。本增量未更改艺术指导正文、主体知识或生图执行规则；此前五案为原检查记录，本轮未冒充在其他 AI 中重新测试。
 
 实际修改：候选 README、示例、安装教程；打包工具、软件测试；试用产物和验证记录；本报告及管理状态。冻结 v0.2、其他七个 Skill、原候选 ZIP 与历史日志不变。新增费用人民币 0 元；新生成图片 0，正式视觉对照仍为 0。用户接下来在其他工具试用后，按教程提供真实输入与结果；优先修复实际出现的问题。停用/回退沿用第 6 节的方法，旧安装备份保留于本地私有目录。
+
+## 8. GitHub 展示整理
+
+所有者要求缩减未实现内容并优化展示。本增量 Base `6119a0cc29157e5974ff562173753ba54e3c8489`，继续使用 `d8/image-design-v03-candidate` 与草稿 PR #10。重写首页与中文快速开始、更新 packages 下载索引，并新增 `docs/assets/wuming-image-design.svg` 原创矢量页头；首页只保留 Image Design、真实下载入口、安装方式、使用示例与简短试用状态。暂停产品、未上线渠道不再作为首页导航；工程证据折叠展示，已有成果文件保留。
+
+用户选中的水墨山水需求作为首页示例，要求解释设计选择的句子移为可选补充。页头是代码绘制的文字标识与抽象图形，不是生成作品或视觉效果证据。通过 `qlmanage -t -s 1400 -o /tmp docs/assets/wuming-image-design.svg` 生成预览并实际查看；修正了窄视口裁切，保留可缩放比例。离线检查三份 README 的 28 个本地链接、SVG XML 与无外部嵌入内容，结果通过；`git diff --check` 通过，试用 ZIP 哈希不变。未改动 Skill 内容、打包产物或运行代码，本轮不重复软件回归或生图测试。
+
+GitHub 仓库简介从 `DesignSkill` 更新为聚焦图片艺术指导的中文介绍，新增 `agent-skills`、`image-design`、`art-direction`、`ai-image-generation` 四个相关标签。仓库仍为 private、默认分支仍为 main。README 改版位于施工分支，待 PR 验收合并后才影响默认首页；本轮没有合并、发布、许可或权限变更。新增图片模型调用 0、新增费用人民币 0 元。
+
+回退：可单独 revert 本次展示提交；仓库简介可恢复为 `DesignSkill`、标签恢复为空，不影响 Skill 或试用包。

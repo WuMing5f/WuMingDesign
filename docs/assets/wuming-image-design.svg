@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" style="max-width:100%;height:auto" role="img" aria-labelledby="title desc">
+  <title id="title">WUMING Image Design</title>
+  <desc id="desc">乌明图片艺术指导 Skill 的文字标识与抽象构图线条。原创矢量品牌图形，非生成作品样张。</desc>
+  <rect width="1200" height="280" rx="18" fill="#F3F1EA"/>
+  <path d="M846 0V280M988 0V280M1130 0V280" stroke="#DCDCD2" stroke-width="1"/>
+  <path d="M790 70H1200M790 140H1200M790 210H1200" stroke="#DCDCD2" stroke-width="1"/>
+  <path d="M842 230C881 156 918 190 961 119S1042 91 1086 49S1157 52 1200 13" fill="none" stroke="#7C927F" stroke-width="2"/>
+  <path d="M790 255C846 240 867 198 923 213S1005 147 1062 174S1148 116 1200 124" fill="none" stroke="#A8B5A2" stroke-width="2"/>
+  <circle cx="988" cy="140" r="58" fill="#DF7B58"/>
+  <path d="M930 140H1046M988 82V198" stroke="#F3F1EA" stroke-width="1" opacity=".55"/>
+  <circle cx="988" cy="140" r="4" fill="#F3F1EA"/>
+  <rect x="52" y="46" width="8" height="8" rx="2" fill="#DF7B58"/>
+  <text x="72" y="55" fill="#526158" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="3">ART DIRECTION FOR AI</text>
+  <text x="48" y="139" fill="#24352D" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">WUMING</text>
+  <text x="53" y="184" fill="#24352D" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="8">IMAGE DESIGN</text>
+  <text x="53" y="237" fill="#526158" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" letter-spacing="2">乌明视觉设计 · 图片艺术指导 Skill</text>
+</svg>

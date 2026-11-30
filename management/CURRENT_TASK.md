@@ -8,4 +8,6 @@ Round 2 authorized by the owner's v0.3 strategic brief: build a separate experim
 
 Owner-authorized private trial continuation: package the candidate for the owner's other AI tools, add Chinese installation/first-use instructions and a self-contained chat document. This is a packaging continuation, not formal adoption or a new visual-test phase. Actual artifacts/checks are in section 7 of [V03_IMPLEMENTATION.md](../docs/V03_IMPLEMENTATION.md); draft PR #10 continues on the same branch.
 
+Owner-requested GitHub presentation continuation: focus the homepage and package index on the actual Image Design trial, simplify the example, add original vector identity, and update About text/topics. No Skill/runtime change. See section 8 of the same report. README changes remain on the task branch pending acceptance; repository visibility/default branch are unchanged.
+
 PR #8 and #9 remain dependencies; neither is merged. Wait for trial feedback and project supervision acceptance before advancing to another phase. Owner approval is still required before merge, licensing, public release or commercial distribution.

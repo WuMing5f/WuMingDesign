@@ -1,24 +1,24 @@
-# 乌明视觉设计 WUMING DESIGN
+# WUMING Image Design · 中文快速开始
 
-一句话描述需求，尝试让 AI 根据专业设计流程完成作品。不要求用户自己选艺术流派。
+[项目首页](README.md) · [完整安装教程](experimental/wuming-image-design/INSTALL.zh-CN.md)
 
-## 选择入口
+## 1. 选择使用方式
 
-| 产品 | 版本 | Skill | Prompt |
-|---|---|---|---|
-| Design Master 综合入口 | 0.1.0-alpha | [Skill](skills/wuming-design-master/SKILL.md) | [中文](skills/wuming-design-master/PROMPT.zh-CN.md) |
-| Image Design 创意生图 | 0.2.0-alpha | [Skill](skills/wuming-image-design/SKILL.md) | [中文](skills/wuming-image-design/PROMPT.zh-CN.md) |
-| Social Design 社交图文 | 0.1.0-alpha | [Skill](skills/wuming-social-design/SKILL.md) | [中文](skills/wuming-social-design/PROMPT.zh-CN.md) |
-| Poster Design 海报 | 0.1.0-alpha | [Skill](skills/wuming-poster-design/SKILL.md) | [中文](skills/wuming-poster-design/PROMPT.zh-CN.md) |
-| Web Design 网站 | 0.1.0-alpha | [Skill](skills/wuming-web-design/SKILL.md) | [中文](skills/wuming-web-design/PROMPT.zh-CN.md) |
-| Slide Design PPT | 0.1.0-alpha | [Skill](skills/wuming-slide-design/SKILL.md) | [中文](skills/wuming-slide-design/PROMPT.zh-CN.md) |
-| Infographic 信息图 | 0.1.0-alpha | [Skill](skills/wuming-infographic/SKILL.md) | [中文](skills/wuming-infographic/PROMPT.zh-CN.md) |
-| Design Core 通用设计 | 0.1.0-alpha | [Skill](skills/wuming-design-core/SKILL.md) | [Prompt](prompts/UNIVERSAL_DESIGN.md) |
+- **支持 Skills：** [下载完整 ZIP](packages/trial/wuming-image-design-0.3.0-experimental-trial.zip?raw=1)，按教程导入或解压，保留整个技能文件夹。
+- **普通聊天工具：** 上传[单文件知识版](packages/trial/WUMING-Image-Design-0.3.0-trial.md)，要求先读取再处理图片需求。
+- **快速体验：** 复制[中文 Prompt](experimental/wuming-image-design/PROMPT.zh-CN.md)，在末尾写自己的需求。
 
-普通聊天：复制对应 Prompt，追加自己的需求。支持 Skills 的宿主：按其说明加载完整技能目录。生图、PPT、代码等实际交付需要相应工具，不能保证所有 AI 都具备这些能力。
+## 2. 提出需求
 
-Image Design 已包含山水、人像、动漫、宠物、建筑、商品、美食、3D、图片编辑以及八种乌明原创艺术方向。
+```text
+使用 WUMING Image Design，生成一张东方水墨山水：
+横版，松树、江水、远山云雾，右上留白，无文字，只要一张。
+```
 
-[艺术指导](skills/wuming-image-design/references/ART_DIRECTION.md) · [试用及评测手册](benchmarks/image-studio/PILOT_RUNBOOK.md) · [本地打包](packages/README.md)。
+想了解方法时，加上“简要说明实际使用的专业知识和关键设计选择”。其他需求见[试用示例](experimental/wuming-image-design/examples/BRIEFS.md)。
 
-当前是私有实验性候选版本；未完成安装、多模型提升测试或公开授权。
+## 3. 查看与反馈
+
+生图依赖目标工具已有能力；缺少生图能力时会交付提示词。记录工具、原始需求、实际结果和最想改的一点，发回研发对话即可。
+
+当前为 v0.3 实验试用包，其他 AI 工具的实际表现待验证。单文件和简版 Prompt 不等同原生 Skill 安装。
