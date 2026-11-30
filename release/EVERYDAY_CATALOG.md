@@ -1,12 +1,12 @@
-# Everyday Design · Alpha candidates
+# Everyday Design · current alpha candidates
 
-One natural-language entry: [Design Master](../skills/wuming-design-master/README.md). Six independent task skills:
+- [Design Master 综合入口](../skills/wuming-design-master/README.md) — 0.1.0-alpha
+- [Image Design 创意生图](../skills/wuming-image-design/README.md) — 0.2.0-alpha
+- [Social Design 社交图文](../skills/wuming-social-design/README.md) — 0.1.0-alpha
+- [Poster Design 海报](../skills/wuming-poster-design/README.md) — 0.1.0-alpha
+- [Web Design 网站](../skills/wuming-web-design/README.md) — 0.1.0-alpha
+- [Slide Design PPT](../skills/wuming-slide-design/README.md) — 0.1.0-alpha
+- [Infographic 信息图](../skills/wuming-infographic/README.md) — 0.1.0-alpha
+- [Design Core 通用设计](../skills/wuming-design-core/README.md) — 0.1.0-alpha
 
-- [image-design](../skills/wuming-image-design/README.md)
-- [social-design](../skills/wuming-social-design/README.md)
-- [poster-design](../skills/wuming-poster-design/README.md)
-- [web-design](../skills/wuming-web-design/README.md)
-- [slide-design](../skills/wuming-slide-design/README.md)
-- [infographic](../skills/wuming-infographic/README.md)
-
-Copy a prompt into a text-capable AI or load a skill on a compatible host using its documented procedure. Real artifacts depend on available tools. All are experimental, unpublished, untested for uplift and pending licensing.
+Private, experimental, not released. No verified uplift or host compatibility.

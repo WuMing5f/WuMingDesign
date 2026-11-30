@@ -1,3 +1,3 @@
-# D1 — Foundation
+# D7 — Alpha validation and release preparation
 
-Status: REVIEW_PENDING once PR exists. Deliver structure, governance, asset schema and first two skill design briefs. Excludes production-ready skills, external assets, paid services and public release. Next task D2 requires acceptance of this baseline. Owner reviews licensing and public/private boundaries separately.
+Current task: offline validation, independent candidate package build and manual matched model pilot. D1–D6 PRs remain prerequisites to acceptance. Do not claim release or uplift before actual evidence. Current next action: execute pilot on authorized existing model accounts, no new spend. Owner approval required before merge, licensing or publication.

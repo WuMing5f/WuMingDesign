@@ -1,0 +1,12 @@
+[
+  {
+    "id": "host-1",
+    "model": "REPLACE_WITH_EXACT_MODEL",
+    "host": "REPLACE_WITH_HOST"
+  },
+  {
+    "id": "host-2",
+    "model": "REPLACE_WITH_EXACT_MODEL",
+    "host": "REPLACE_WITH_HOST"
+  }
+]
